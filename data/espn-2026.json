@@ -2887,7 +2887,7 @@
       "b": "owner:blake",
       "bl": "Blake",
       "bt": "Pasta Holy Trinity ",
-      "bs": 166.22,
+      "bs": 170.22,
       "status": "LIVE",
       "aTeamId": 5,
       "bTeamId": 10
@@ -2913,7 +2913,7 @@
       "a": "owner:gilguy",
       "al": "Gilguy",
       "at": "Dico Rowdle",
-      "as": 139.7,
+      "as": 139.4,
       "b": "owner:michael",
       "bl": "Michael",
       "bt": "Unbridled Enthusiasm",
@@ -2928,7 +2928,7 @@
       "a": "owner:nick",
       "al": "Nick",
       "at": "The Azz Train",
-      "as": 150.04,
+      "as": 151.04,
       "b": "owner:rich",
       "bl": "Rich",
       "bt": "Right Reverend Raisins ",
@@ -50723,7 +50723,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 16
+            "points": 17
           },
           {
             "playerId": 4036133,
@@ -51973,7 +51973,7 @@
             ],
             "lineupSlotId": 23,
             "status": "STARTER",
-            "points": 14.1
+            "points": 13.8
           },
           {
             "playerId": 4870808,
@@ -52385,7 +52385,7 @@
             ],
             "lineupSlotId": 6,
             "status": "STARTER",
-            "points": 6.9
+            "points": 10.9
           },
           {
             "playerId": 4686361,
@@ -52465,5 +52465,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-30T03:53:24.635Z"
+  "updatedAt": "2026-11-30T06:42:31.586Z"
 }
