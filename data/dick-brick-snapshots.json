@@ -1258,7 +1258,9 @@
             "winProbability": 0
           }
         }
-      ]
+      ],
+      "finalizedAt": "2026-12-01T08:10:41.810Z",
+      "awardManager": null
     }
   ]
 }

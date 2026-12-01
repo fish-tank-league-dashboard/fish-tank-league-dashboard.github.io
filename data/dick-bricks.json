@@ -135,6 +135,13 @@
       "reason": "No losing team had at least a 50.0% win probability immediately before the first Monday kickoff.",
       "highestLosingWinProbability": 13,
       "capturedAt": "2026-11-24T00:55:00.088Z"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "reason": "No losing team had at least a 50.0% win probability immediately before the first Monday kickoff.",
+      "highestLosingWinProbability": 5.6,
+      "capturedAt": "2026-12-01T00:55:00.099Z"
     }
   ]
 }
