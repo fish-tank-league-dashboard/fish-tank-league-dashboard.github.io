@@ -3036,6 +3036,246 @@
     },
     "items": [
       {
+        "id": "espn:da1bae1d-2dde-47d1-9985-fe9f76056010:DROP:3124679:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 3124679,
+        "player": "Jason Sanders",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.497Z",
+        "completedAt": "2026-12-02T09:07:34.497Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:da1bae1d-2dde-47d1-9985-fe9f76056010:WAIVER:5081335:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 5081335,
+        "player": "Drew Stevens",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.497Z",
+        "completedAt": "2026-12-02T09:07:34.497Z",
+        "scoringPeriodId": 13,
+        "faab": 0
+      },
+      {
+        "id": "espn:2e7f03ce-23ca-41e8-8c84-472b3649a3fa:DROP:12483:9",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 12483,
+        "player": "Matthew Stafford",
+        "position": null,
+        "teamId": 9,
+        "team": "Dico Rowdle",
+        "manager": "Gilguy",
+        "ownerId": "owner:gilguy",
+        "date": "2026-12-02T09:07:34.425Z",
+        "completedAt": "2026-12-02T09:07:34.425Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:2e7f03ce-23ca-41e8-8c84-472b3649a3fa:WAIVER:4682648:9",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4682648,
+        "player": "Malachi Fields",
+        "position": null,
+        "teamId": 9,
+        "team": "Dico Rowdle",
+        "manager": "Gilguy",
+        "ownerId": "owner:gilguy",
+        "date": "2026-12-02T09:07:34.425Z",
+        "completedAt": "2026-12-02T09:07:34.425Z",
+        "scoringPeriodId": 13,
+        "faab": 0
+      },
+      {
+        "id": "espn:9301a2bc-2f42-4484-ab78-a14754085396:DROP:4430539:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4430539,
+        "player": "Player #4430539",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.425Z",
+        "completedAt": "2026-12-02T09:07:34.425Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:9301a2bc-2f42-4484-ab78-a14754085396:WAIVER:3046439:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 3046439,
+        "player": "Hunter Henry",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.425Z",
+        "completedAt": "2026-12-02T09:07:34.425Z",
+        "scoringPeriodId": 13,
+        "faab": 0
+      },
+      {
+        "id": "espn:4b17ea30-ef14-4ce5-a9e8-5d71251ff947:DROP:-16019:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": -16019,
+        "player": "Player #-16019",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.424Z",
+        "completedAt": "2026-12-02T09:07:34.424Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:4b17ea30-ef14-4ce5-a9e8-5d71251ff947:WAIVER:-16025:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": -16025,
+        "player": "49ers D/ST",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.424Z",
+        "completedAt": "2026-12-02T09:07:34.424Z",
+        "scoringPeriodId": 13,
+        "faab": 3
+      },
+      {
+        "id": "espn:c2eafab4-074d-4ed0-9e69-f99f6906c2a7:DROP:4600981:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4600981,
+        "player": "Pat Bryant",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.424Z",
+        "completedAt": "2026-12-02T09:07:34.424Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:c2eafab4-074d-4ed0-9e69-f99f6906c2a7:WAIVER:4688380:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4688380,
+        "player": "Cam Ward",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-02T09:07:34.424Z",
+        "completedAt": "2026-12-02T09:07:34.424Z",
+        "scoringPeriodId": 13,
+        "faab": 1
+      },
+      {
+        "id": "espn:d8ac2108-806a-42a2-ad38-627393a4ef33:DROP:4686468:1",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4686468,
+        "player": "Player #4686468",
+        "position": null,
+        "teamId": 1,
+        "team": "Unbridled Enthusiasm",
+        "manager": "Michael",
+        "ownerId": "owner:michael",
+        "date": "2026-12-02T09:07:34.423Z",
+        "completedAt": "2026-12-02T09:07:34.423Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:d8ac2108-806a-42a2-ad38-627393a4ef33:WAIVER:4431545:1",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4431545,
+        "player": "Will Shipley",
+        "position": null,
+        "teamId": 1,
+        "team": "Unbridled Enthusiasm",
+        "manager": "Michael",
+        "ownerId": "owner:michael",
+        "date": "2026-12-02T09:07:34.423Z",
+        "completedAt": "2026-12-02T09:07:34.423Z",
+        "scoringPeriodId": 13,
+        "faab": 4
+      },
+      {
+        "id": "espn:c1497e34-746b-47b6-92d6-ad82c52f53ef:DROP:3128429:6",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 3128429,
+        "player": "Courtland Sutton",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-02T09:07:34.422Z",
+        "completedAt": "2026-12-02T09:07:34.422Z",
+        "scoringPeriodId": 13,
+        "faab": null
+      },
+      {
+        "id": "espn:c1497e34-746b-47b6-92d6-ad82c52f53ef:WAIVER:4360569:6",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4360569,
+        "player": "Jordan Mason",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-02T09:07:34.422Z",
+        "completedAt": "2026-12-02T09:07:34.422Z",
+        "scoringPeriodId": 13,
+        "faab": 10
+      },
+      {
+        "id": "espn:6e7ba63a-b180-4d4a-afb7-961a9a2a1db1:WAIVER:4695883:3",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4695883,
+        "player": "Jalen Coker",
+        "position": null,
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "date": "2026-12-02T09:07:34.262Z",
+        "completedAt": "2026-12-02T09:07:34.262Z",
+        "scoringPeriodId": 13,
+        "faab": 11
+      },
+      {
         "id": "espn:5a751c7c-f8bd-4e47-8f8d-ab4a62d2c5cc:DROP:4869645:9",
         "kind": "DROP",
         "type": "DROP",
@@ -53522,13 +53762,13 @@
             "points": 0
           },
           {
-            "playerId": 4686468,
-            "player": "Seth McGowan",
-            "position": "RB",
+            "playerId": 4710855,
+            "player": "Konata Mumpfield",
+            "position": "WR",
             "eligibleSlots": [
-              25,
-              2,
               3,
+              4,
+              5,
               23,
               7,
               20,
@@ -53539,13 +53779,12 @@
             "points": 0
           },
           {
-            "playerId": 4710855,
-            "player": "Konata Mumpfield",
-            "position": "WR",
+            "playerId": 4431545,
+            "player": "Will Shipley",
+            "position": "RB",
             "eligibleSlots": [
+              2,
               3,
-              4,
-              5,
               23,
               7,
               20,
@@ -54058,6 +54297,23 @@
             "lineupSlotId": 20,
             "status": "BENCH",
             "points": 0
+          },
+          {
+            "playerId": 4695883,
+            "player": "Jalen Coker",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
           }
         ],
         "slots": [
@@ -54513,23 +54769,6 @@
             "points": 0
           },
           {
-            "playerId": 4600981,
-            "player": "Pat Bryant",
-            "position": "WR",
-            "eligibleSlots": [
-              3,
-              4,
-              5,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": -16027,
             "player": "Buccaneers D/ST",
             "position": "D/ST",
@@ -54540,32 +54779,6 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
-          },
-          {
-            "playerId": 3124679,
-            "player": "Jason Sanders",
-            "position": "K",
-            "eligibleSlots": [
-              17,
-              20,
-              21
-            ],
-            "lineupSlotId": 17,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": -16019,
-            "player": "Giants D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
             "points": 0
           },
           {
@@ -54585,8 +54798,35 @@
             "points": 0
           },
           {
-            "playerId": 4430539,
-            "player": "Brenton Strange",
+            "playerId": -16025,
+            "player": "49ers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4688380,
+            "player": "Cam Ward",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3046439,
+            "player": "Hunter Henry",
             "position": "TE",
             "eligibleSlots": [
               5,
@@ -54597,6 +54837,20 @@
               21
             ],
             "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 5081335,
+            "player": "Drew Stevens",
+            "position": "K",
+            "eligibleSlots": [
+              25,
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
             "status": "STARTER",
             "points": 0
           }
@@ -54698,23 +54952,6 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": 3128429,
-            "player": "Courtland Sutton",
-            "position": "WR",
-            "eligibleSlots": [
-              3,
-              4,
-              5,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
             "points": 0
           },
           {
@@ -54847,6 +55084,22 @@
               3,
               4,
               5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360569,
+            "player": "Jordan Mason",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
               23,
               7,
               20,
@@ -55596,20 +55849,6 @@
             "points": 0
           },
           {
-            "playerId": 12483,
-            "player": "Matthew Stafford",
-            "position": "QB",
-            "eligibleSlots": [
-              0,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": -16004,
             "player": "Bengals D/ST",
             "position": "D/ST",
@@ -55649,6 +55888,24 @@
               21
             ],
             "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4682648,
+            "player": "Malachi Fields",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
             "status": "STARTER",
             "points": 0
           }
@@ -55859,23 +56116,6 @@
             "points": 0
           },
           {
-            "playerId": 5083754,
-            "player": "Ryan Flournoy",
-            "position": "WR",
-            "eligibleSlots": [
-              3,
-              4,
-              5,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 3046779,
             "player": "Jared Goff",
             "position": "QB",
@@ -55906,6 +56146,23 @@
             "lineupSlotId": 20,
             "status": "BENCH",
             "points": 0
+          },
+          {
+            "playerId": 4373678,
+            "player": "Khalil Shakir",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
           }
         ],
         "slots": [
@@ -55923,5 +56180,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-02T08:09:18.763Z"
+  "updatedAt": "2026-12-02T11:49:04.761Z"
 }
