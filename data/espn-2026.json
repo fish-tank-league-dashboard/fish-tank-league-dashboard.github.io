@@ -54045,8 +54045,8 @@
             "points": 0
           },
           {
-            "playerId": 4371733,
-            "player": "Kenny Gainwell",
+            "playerId": 3116389,
+            "player": "Samaje Perine",
             "position": "RB",
             "eligibleSlots": [
               2,
@@ -54123,7 +54123,7 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
+            "lineupSlotId": 4,
             "status": "STARTER",
             "points": 0
           },
@@ -54171,8 +54171,8 @@
               20,
               21
             ],
-            "lineupSlotId": 4,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -54200,8 +54200,8 @@
               20,
               21
             ],
-            "lineupSlotId": 6,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -54216,8 +54216,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 6,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -54245,8 +54245,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -54699,8 +54699,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -54765,8 +54765,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -54778,8 +54778,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 16,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -54807,8 +54807,8 @@
               20,
               21
             ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -54987,22 +54987,6 @@
             "points": 0
           },
           {
-            "playerId": 3121023,
-            "player": "Dallas Goedert",
-            "position": "TE",
-            "eligibleSlots": [
-              5,
-              6,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": -16014,
             "player": "Rams D/ST",
             "position": "D/ST",
@@ -55101,6 +55085,38 @@
             "eligibleSlots": [
               2,
               3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4568490,
+            "player": "RJ Harvey",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4367209,
+            "player": "Greg Dulcich",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
               23,
               7,
               20,
@@ -55877,22 +55893,6 @@
             "points": 0
           },
           {
-            "playerId": 4361411,
-            "player": "Pat Freiermuth",
-            "position": "TE",
-            "eligibleSlots": [
-              5,
-              6,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 6,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4682648,
             "player": "Malachi Fields",
             "position": "WR",
@@ -55907,6 +55907,23 @@
               21
             ],
             "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685504,
+            "player": "Sam Roush",
+            "position": "TE",
+            "eligibleSlots": [
+              25,
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
             "status": "STARTER",
             "points": 0
           }
@@ -56181,5 +56198,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-02T12:27:10.116Z"
+  "updatedAt": "2026-12-03T13:36:20.329Z"
 }
