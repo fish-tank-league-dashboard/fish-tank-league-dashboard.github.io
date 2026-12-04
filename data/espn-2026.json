@@ -2962,7 +2962,7 @@
       "b": "owner:chris",
       "bl": "Chris",
       "bt": "Backup Meat",
-      "bs": 0,
+      "bs": 24.2,
       "status": "LIVE",
       "aTeamId": 5,
       "bTeamId": 6
@@ -2977,7 +2977,7 @@
       "b": "owner:nyle",
       "bl": "Nyle",
       "bt": "The Blessed Sherpa ",
-      "bs": 0,
+      "bs": 9.2,
       "status": "LIVE",
       "aTeamId": 9,
       "bTeamId": 7
@@ -2988,11 +2988,11 @@
       "a": "owner:rich",
       "al": "Rich",
       "at": "Right Reverend Raisins ",
-      "as": 0,
+      "as": 19.4,
       "b": "owner:min",
       "bl": "Min",
       "bt": "Splitpeesoup",
-      "bs": 0,
+      "bs": 2.5,
       "status": "LIVE",
       "aTeamId": 3,
       "bTeamId": 8
@@ -3003,7 +3003,7 @@
       "a": "owner:nick",
       "al": "Nick",
       "at": "The Azz Train",
-      "as": 0,
+      "as": 15,
       "b": "owner:jake",
       "bl": "Jake",
       "bt": "Serenity Now, Insanity Later",
@@ -3022,7 +3022,7 @@
       "b": "owner:blake",
       "bl": "Blake",
       "bt": "Pasta Holy Trinity ",
-      "bs": 0,
+      "bs": 19,
       "status": "LIVE",
       "aTeamId": 1,
       "bTeamId": 10
@@ -53569,7 +53569,7 @@
               20,
               21
             ],
-            "lineupSlotId": 4,
+            "lineupSlotId": 23,
             "status": "STARTER",
             "points": 0
           },
@@ -53586,7 +53586,7 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
+            "lineupSlotId": 4,
             "status": "STARTER",
             "points": 0
           },
@@ -53602,8 +53602,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -53740,8 +53740,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 2,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -53776,7 +53776,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 6.3
           },
           {
             "playerId": 4431545,
@@ -54218,7 +54218,7 @@
             ],
             "lineupSlotId": 6,
             "status": "STARTER",
-            "points": 0
+            "points": 6.4
           },
           {
             "playerId": -16007,
@@ -54263,7 +54263,7 @@
             ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
+            "points": 13
           },
           {
             "playerId": 4696044,
@@ -54517,7 +54517,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 0
+            "points": 15
           },
           {
             "playerId": 3126486,
@@ -54767,7 +54767,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 6
           },
           {
             "playerId": -16027,
@@ -54826,22 +54826,6 @@
             "points": 0
           },
           {
-            "playerId": 3046439,
-            "player": "Hunter Henry",
-            "position": "TE",
-            "eligibleSlots": [
-              5,
-              6,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 6,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 5081335,
             "player": "Drew Stevens",
             "position": "K",
@@ -54852,6 +54836,22 @@
               21
             ],
             "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4576297,
+            "player": "AJ Barner",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
             "status": "STARTER",
             "points": 0
           }
@@ -54967,7 +54967,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 11.2
           },
           {
             "playerId": 4701936,
@@ -54997,7 +54997,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 0
+            "points": 13
           },
           {
             "playerId": 2971573,
@@ -55208,7 +55208,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 9.2
           },
           {
             "playerId": 4685472,
@@ -55240,8 +55240,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -55320,19 +55320,6 @@
             "points": 0
           },
           {
-            "playerId": -16020,
-            "player": "Jets D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4882093,
             "player": "Bhayshul Tuten",
             "position": "RB",
@@ -55344,8 +55331,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -55377,6 +55364,36 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4366031,
+            "player": "Tank Dell",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16021,
+            "player": "Eagles D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
             "points": 0
           }
         ],
@@ -55426,8 +55443,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -55442,9 +55459,9 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 2.5
           },
           {
             "playerId": 4595348,
@@ -55476,8 +55493,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -55509,8 +55526,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -55528,7 +55545,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 16.6
           },
           {
             "playerId": 4572680,
@@ -55542,8 +55559,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 6,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -55587,37 +55604,8 @@
               20,
               21
             ],
-            "lineupSlotId": 0,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": 4360635,
-            "player": "Chig Okonkwo",
-            "position": "TE",
-            "eligibleSlots": [
-              5,
-              6,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 6,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": -16028,
-            "player": "Commanders D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -55649,6 +55637,33 @@
               21
             ],
             "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3912547,
+            "player": "Sam Darnold",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16009,
+            "player": "Packers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
             "status": "STARTER",
             "points": 0
           }
@@ -55879,20 +55894,6 @@
             "points": 0
           },
           {
-            "playerId": 5082424,
-            "player": "Dominic Zvada",
-            "position": "K",
-            "eligibleSlots": [
-              25,
-              17,
-              20,
-              21
-            ],
-            "lineupSlotId": 17,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4682648,
             "player": "Malachi Fields",
             "position": "WR",
@@ -55924,6 +55925,19 @@
               21
             ],
             "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 2473037,
+            "player": "Jason Myers",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
             "status": "STARTER",
             "points": 0
           }
@@ -55975,7 +55989,7 @@
             ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
+            "points": 19
           },
           {
             "playerId": 4241478,
@@ -56198,5 +56212,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-03T13:36:20.329Z"
+  "updatedAt": "2026-12-04T07:12:02.033Z"
 }
