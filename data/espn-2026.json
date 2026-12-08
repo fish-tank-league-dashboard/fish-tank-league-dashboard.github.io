@@ -4,7 +4,7 @@
   "leagueName": "The Fish Tank",
   "available": true,
   "source": "ESPN Fantasy Football",
-  "currentWeek": 13,
+  "currentWeek": 14,
   "isActive": true,
   "draftCompleteDate": 1788808729703,
   "drafts": [
@@ -1965,90 +1965,90 @@
       "team": "8 Hole Reverend Rate",
       "manager": "Mob",
       "ownerId": "owner:mob",
-      "record": "8-4-0",
-      "pf": 1722.2,
-      "pa": 1627.14
+      "record": "9-4-0",
+      "pf": 1853.4,
+      "pa": 1723.54
     },
     {
       "rank": 2,
-      "team": "Serenity Now, Insanity Later",
-      "manager": "Jake",
-      "ownerId": "owner:jake",
-      "record": "8-4-0",
-      "pf": 1651.88,
-      "pa": 1540.38
-    },
-    {
-      "rank": 3,
       "team": "Unbridled Enthusiasm",
       "manager": "Michael",
       "ownerId": "owner:michael",
-      "record": "7-5-0",
-      "pf": 1670.26,
-      "pa": 1563.26
+      "record": "8-5-0",
+      "pf": 1791.1,
+      "pa": 1681.88
+    },
+    {
+      "rank": 3,
+      "team": "Serenity Now, Insanity Later",
+      "manager": "Jake",
+      "ownerId": "owner:jake",
+      "record": "8-5-0",
+      "pf": 1753.2,
+      "pa": 1643.8
     },
     {
       "rank": 4,
       "team": "Backup Meat",
       "manager": "Chris",
       "ownerId": "owner:chris",
-      "record": "7-5-0",
-      "pf": 1609.86,
-      "pa": 1526.84
+      "record": "7-6-0",
+      "pf": 1706.26,
+      "pa": 1658.04
     },
     {
       "rank": 5,
       "team": "Pasta Holy Trinity ",
       "manager": "Blake",
       "ownerId": "owner:blake",
-      "record": "6-6-0",
-      "pf": 1668.8,
-      "pa": 1664.34
+      "record": "6-7-0",
+      "pf": 1787.42,
+      "pa": 1785.18
     },
     {
       "rank": 6,
-      "team": "Dico Rowdle",
-      "manager": "Gilguy",
-      "ownerId": "owner:gilguy",
-      "record": "6-6-0",
-      "pf": 1549.02,
-      "pa": 1483.52
+      "team": "The Blessed Sherpa ",
+      "manager": "Nyle",
+      "ownerId": "owner:nyle",
+      "record": "6-7-0",
+      "pf": 1742.3,
+      "pa": 1818.66
     },
     {
       "rank": 7,
       "team": "Right Reverend Raisins ",
       "manager": "Rich",
       "ownerId": "owner:rich",
-      "record": "5-7-0",
-      "pf": 1601.86,
-      "pa": 1612.26
+      "record": "6-7-0",
+      "pf": 1726.74,
+      "pa": 1723.34
     },
     {
       "rank": 8,
-      "team": "The Blessed Sherpa ",
-      "manager": "Nyle",
-      "ownerId": "owner:nyle",
-      "record": "5-7-0",
-      "pf": 1581.18,
-      "pa": 1700.2
+      "team": "Dico Rowdle",
+      "manager": "Gilguy",
+      "ownerId": "owner:gilguy",
+      "record": "6-7-0",
+      "pf": 1667.48,
+      "pa": 1644.64
     },
     {
       "rank": 9,
       "team": "The Azz Train",
       "manager": "Nick",
       "ownerId": "owner:nick",
-      "record": "4-8-0",
-      "pf": 1421.92,
-      "pa": 1620.54
+      "record": "5-8-0",
+      "pf": 1525.34,
+      "pa": 1721.86
     },
     {
       "rank": 10,
       "team": "Splitpeesoup",
       "manager": "Min",
       "ownerId": "owner:min",
-      "record": "4-8-0",
-      "pf": 1378.22,
-      "pa": 1516.72
+      "record": "4-9-0",
+      "pf": 1489.3,
+      "pa": 1641.6
     }
   ],
   "games": [
@@ -2958,12 +2958,12 @@
       "a": "owner:mob",
       "al": "Mob",
       "at": "8 Hole Reverend Rate",
-      "as": 114.6,
+      "as": 131.2,
       "b": "owner:chris",
       "bl": "Chris",
       "bt": "Backup Meat",
       "bs": 96.4,
-      "status": "LIVE",
+      "status": "FINAL",
       "aTeamId": 5,
       "bTeamId": 6
     },
@@ -2973,12 +2973,12 @@
       "a": "owner:gilguy",
       "al": "Gilguy",
       "at": "Dico Rowdle",
-      "as": 100.26,
+      "as": 118.46,
       "b": "owner:nyle",
       "bl": "Nyle",
       "bt": "The Blessed Sherpa ",
       "bs": 161.12,
-      "status": "LIVE",
+      "status": "FINAL",
       "aTeamId": 9,
       "bTeamId": 7
     },
@@ -2988,12 +2988,12 @@
       "a": "owner:rich",
       "al": "Rich",
       "at": "Right Reverend Raisins ",
-      "as": 94.38,
+      "as": 124.88,
       "b": "owner:min",
       "bl": "Min",
       "bt": "Splitpeesoup",
-      "bs": 104.8,
-      "status": "LIVE",
+      "bs": 111.08,
+      "status": "FINAL",
       "aTeamId": 3,
       "bTeamId": 8
     },
@@ -3003,12 +3003,12 @@
       "a": "owner:nick",
       "al": "Nick",
       "at": "The Azz Train",
-      "as": 95.82,
+      "as": 103.42,
       "b": "owner:jake",
       "bl": "Jake",
       "bt": "Serenity Now, Insanity Later",
-      "bs": 86.2,
-      "status": "LIVE",
+      "bs": 101.32,
+      "status": "FINAL",
       "aTeamId": 4,
       "bTeamId": 2
     },
@@ -3018,21 +3018,96 @@
       "a": "owner:michael",
       "al": "Michael",
       "at": "Unbridled Enthusiasm",
-      "as": 98.94,
+      "as": 120.84,
       "b": "owner:blake",
       "bl": "Blake",
       "bt": "Pasta Holy Trinity ",
       "bs": 118.62,
-      "status": "LIVE",
+      "status": "FINAL",
       "aTeamId": 1,
       "bTeamId": 10
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "a": "owner:gilguy",
+      "al": "Gilguy",
+      "at": "Dico Rowdle",
+      "as": 0,
+      "b": "owner:rich",
+      "bl": "Rich",
+      "bt": "Right Reverend Raisins ",
+      "bs": 0,
+      "status": "LIVE",
+      "aTeamId": 9,
+      "bTeamId": 3
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "a": "owner:blake",
+      "al": "Blake",
+      "at": "Pasta Holy Trinity ",
+      "as": 0,
+      "b": "owner:nick",
+      "bl": "Nick",
+      "bt": "The Azz Train",
+      "bs": 0,
+      "status": "LIVE",
+      "aTeamId": 10,
+      "bTeamId": 4
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "a": "owner:jake",
+      "al": "Jake",
+      "at": "Serenity Now, Insanity Later",
+      "as": 0,
+      "b": "owner:chris",
+      "bl": "Chris",
+      "bt": "Backup Meat",
+      "bs": 0,
+      "status": "LIVE",
+      "aTeamId": 2,
+      "bTeamId": 6
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "a": "owner:nyle",
+      "al": "Nyle",
+      "at": "The Blessed Sherpa ",
+      "as": 0,
+      "b": "owner:mob",
+      "bl": "Mob",
+      "bt": "8 Hole Reverend Rate",
+      "bs": 0,
+      "status": "LIVE",
+      "aTeamId": 7,
+      "bTeamId": 5
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "a": "owner:michael",
+      "al": "Michael",
+      "at": "Unbridled Enthusiasm",
+      "as": 0,
+      "b": "owner:min",
+      "bl": "Min",
+      "bt": "Splitpeesoup",
+      "bs": 0,
+      "status": "LIVE",
+      "aTeamId": 1,
+      "bTeamId": 8
     }
   ],
   "transactions": {
     "available": true,
     "coverage": {
       "status": "partial",
-      "note": "Recent ESPN transactions captured for the current and previous scoring periods; older verified records are retained."
+      "note": "Recent ESPN transactions captured for the current and previous scoring periods; older verified records are retained. unsupported mTransactions2 response for scoring period 14."
     },
     "items": [
       {
@@ -6692,9 +6767,9 @@
         "manager": "Michael",
         "ownerId": "owner:michael",
         "faab": 1,
-        "totalPoints": 140,
+        "totalPoints": 148,
         "starterPoints": 127,
-        "scoredPeriods": 11,
+        "scoredPeriods": 12,
         "coverage": "complete"
       },
       {
@@ -6706,9 +6781,9 @@
         "manager": "Blake",
         "ownerId": "owner:blake",
         "faab": 2,
-        "totalPoints": 114.08,
+        "totalPoints": 143.84,
         "starterPoints": 90.66,
-        "scoredPeriods": 6,
+        "scoredPeriods": 7,
         "coverage": "complete"
       },
       {
@@ -6720,9 +6795,9 @@
         "manager": "Gilguy",
         "ownerId": "owner:gilguy",
         "faab": 0,
-        "totalPoints": 106.5,
-        "starterPoints": 64.4,
-        "scoredPeriods": 6,
+        "totalPoints": 133.66,
+        "starterPoints": 91.56,
+        "scoredPeriods": 7,
         "coverage": "complete"
       },
       {
@@ -6734,9 +6809,23 @@
         "manager": "Rich",
         "ownerId": "owner:rich",
         "faab": 2,
-        "totalPoints": 105.6,
-        "starterPoints": 70.7,
-        "scoredPeriods": 7,
+        "totalPoints": 118.6,
+        "starterPoints": 83.7,
+        "scoredPeriods": 8,
+        "coverage": "complete"
+      },
+      {
+        "id": "pickup:9:4702555",
+        "playerId": 4702555,
+        "player": "Jonah Coleman",
+        "teamId": 9,
+        "team": "Dico Rowdle",
+        "manager": "Gilguy",
+        "ownerId": "owner:gilguy",
+        "faab": 10,
+        "totalPoints": 114.5,
+        "starterPoints": 85.2,
+        "scoredPeriods": 10,
         "coverage": "complete"
       },
       {
@@ -6750,7 +6839,7 @@
         "faab": 17,
         "totalPoints": 102.5,
         "starterPoints": 28.7,
-        "scoredPeriods": 8,
+        "scoredPeriods": 9,
         "coverage": "complete"
       },
       {
@@ -6768,17 +6857,17 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:9:4702555",
-        "playerId": 4702555,
-        "player": "Jonah Coleman",
-        "teamId": 9,
-        "team": "Dico Rowdle",
-        "manager": "Gilguy",
-        "ownerId": "owner:gilguy",
-        "faab": 10,
-        "totalPoints": 98.2,
-        "starterPoints": 68.9,
-        "scoredPeriods": 9,
+        "id": "pickup:4:-16005",
+        "playerId": -16005,
+        "player": "Browns D/ST",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 5,
+        "totalPoints": 100,
+        "starterPoints": 38,
+        "scoredPeriods": 8,
         "coverage": "complete"
       },
       {
@@ -6790,23 +6879,9 @@
         "manager": "Chris",
         "ownerId": "owner:chris",
         "faab": 10,
-        "totalPoints": 88.9,
-        "starterPoints": 88.9,
-        "scoredPeriods": 8,
-        "coverage": "complete"
-      },
-      {
-        "id": "pickup:4:-16005",
-        "playerId": -16005,
-        "player": "Browns D/ST",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 5,
-        "totalPoints": 81,
-        "starterPoints": 38,
-        "scoredPeriods": 7,
+        "totalPoints": 94.5,
+        "starterPoints": 94.5,
+        "scoredPeriods": 9,
         "coverage": "complete"
       },
       {
@@ -6818,10 +6893,24 @@
         "manager": "Nick",
         "ownerId": "owner:nick",
         "faab": 2,
-        "totalPoints": 77,
-        "starterPoints": 59,
-        "scoredPeriods": 5,
+        "totalPoints": 92,
+        "starterPoints": 74,
+        "scoredPeriods": 6,
         "coverage": "partial"
+      },
+      {
+        "id": "pickup:4:4385690",
+        "playerId": 4385690,
+        "player": "Dalton Kincaid",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 6,
+        "totalPoints": 69.6,
+        "starterPoints": 13.3,
+        "scoredPeriods": 11,
+        "coverage": "complete"
       },
       {
         "id": "pickup:9:4685720",
@@ -6835,6 +6924,20 @@
         "totalPoints": 69.08,
         "starterPoints": 69.08,
         "scoredPeriods": 5,
+        "coverage": "complete"
+      },
+      {
+        "id": "pickup:4:4036133",
+        "playerId": 4036133,
+        "player": "Player #4036133",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 3,
+        "totalPoints": 63.7,
+        "starterPoints": 63.7,
+        "scoredPeriods": 6,
         "coverage": "complete"
       },
       {
@@ -6852,6 +6955,34 @@
         "coverage": "complete"
       },
       {
+        "id": "pickup:4:4870653",
+        "playerId": 4870653,
+        "player": "KC Concepcion",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 5,
+        "totalPoints": 59.2,
+        "starterPoints": 40.4,
+        "scoredPeriods": 5,
+        "coverage": "complete"
+      },
+      {
+        "id": "pickup:4:4567104",
+        "playerId": 4567104,
+        "player": "Will Reichard",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 7,
+        "totalPoints": 58,
+        "starterPoints": 58,
+        "scoredPeriods": 8,
+        "coverage": "complete"
+      },
+      {
         "id": "pickup:9:2473037",
         "playerId": 2473037,
         "player": "Jason Myers",
@@ -6866,34 +6997,6 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:4:4385690",
-        "playerId": 4385690,
-        "player": "Dalton Kincaid",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 6,
-        "totalPoints": 55.5,
-        "starterPoints": 13.3,
-        "scoredPeriods": 10,
-        "coverage": "complete"
-      },
-      {
-        "id": "pickup:4:4036133",
-        "playerId": 4036133,
-        "player": "Player #4036133",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 3,
-        "totalPoints": 52.9,
-        "starterPoints": 52.9,
-        "scoredPeriods": 5,
-        "coverage": "complete"
-      },
-      {
         "id": "pickup:1:3917232",
         "playerId": 3917232,
         "player": "Tyler Bass",
@@ -6902,8 +7005,22 @@
         "manager": "Michael",
         "ownerId": "owner:michael",
         "faab": 0,
-        "totalPoints": 49,
-        "starterPoints": 49,
+        "totalPoints": 56,
+        "starterPoints": 56,
+        "scoredPeriods": 5,
+        "coverage": "complete"
+      },
+      {
+        "id": "pickup:2:-16034",
+        "playerId": -16034,
+        "player": "Texans D/ST",
+        "teamId": 2,
+        "team": "Serenity Now, Insanity Later",
+        "manager": "Jake",
+        "ownerId": "owner:jake",
+        "faab": 5,
+        "totalPoints": 52,
+        "starterPoints": 40,
         "scoredPeriods": 4,
         "coverage": "complete"
       },
@@ -6922,44 +7039,30 @@
         "coverage": "partial"
       },
       {
-        "id": "pickup:4:4567104",
-        "playerId": 4567104,
-        "player": "Will Reichard",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 7,
-        "totalPoints": 44,
-        "starterPoints": 44,
-        "scoredPeriods": 7,
-        "coverage": "complete"
-      },
-      {
-        "id": "pickup:4:4870653",
-        "playerId": 4870653,
-        "player": "KC Concepcion",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 5,
-        "totalPoints": 41.8,
-        "starterPoints": 23,
+        "id": "pickup:1:4373626",
+        "playerId": 4373626,
+        "player": "Tyler Allgeier",
+        "teamId": 1,
+        "team": "Unbridled Enthusiasm",
+        "manager": "Michael",
+        "ownerId": "owner:michael",
+        "faab": 16,
+        "totalPoints": 42.1,
+        "starterPoints": 24.1,
         "scoredPeriods": 4,
         "coverage": "complete"
       },
       {
-        "id": "pickup:2:-16034",
-        "playerId": -16034,
-        "player": "Texans D/ST",
-        "teamId": 2,
-        "team": "Serenity Now, Insanity Later",
-        "manager": "Jake",
-        "ownerId": "owner:jake",
-        "faab": 5,
-        "totalPoints": 40,
-        "starterPoints": 40,
+        "id": "pickup:5:3916433",
+        "playerId": 3916433,
+        "player": "Jakobi Meyers",
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "faab": 2,
+        "totalPoints": 41.8,
+        "starterPoints": 29.3,
         "scoredPeriods": 3,
         "coverage": "complete"
       },
@@ -7000,23 +7103,9 @@
         "manager": "Nyle",
         "ownerId": "owner:nyle",
         "faab": 0,
-        "totalPoints": 30.8,
+        "totalPoints": 31.1,
         "starterPoints": 7.4,
-        "scoredPeriods": 5,
-        "coverage": "complete"
-      },
-      {
-        "id": "pickup:5:3916433",
-        "playerId": 3916433,
-        "player": "Jakobi Meyers",
-        "teamId": 5,
-        "team": "8 Hole Reverend Rate",
-        "manager": "Mob",
-        "ownerId": "owner:mob",
-        "faab": 2,
-        "totalPoints": 24.5,
-        "starterPoints": 12,
-        "scoredPeriods": 2,
+        "scoredPeriods": 6,
         "coverage": "complete"
       },
       {
@@ -7034,6 +7123,20 @@
         "coverage": "complete"
       },
       {
+        "id": "pickup:4:4612826",
+        "playerId": 4612826,
+        "player": "Ladd McConkey",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 19,
+        "totalPoints": 23,
+        "starterPoints": 5.8,
+        "scoredPeriods": 2,
+        "coverage": "complete"
+      },
+      {
         "id": "pickup:5:3150744",
         "playerId": 3150744,
         "player": "Chase McLaughlin",
@@ -7048,17 +7151,17 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:1:4373626",
-        "playerId": 4373626,
-        "player": "Tyler Allgeier",
-        "teamId": 1,
-        "team": "Unbridled Enthusiasm",
-        "manager": "Michael",
-        "ownerId": "owner:michael",
-        "faab": 16,
-        "totalPoints": 20.3,
-        "starterPoints": 2.3,
-        "scoredPeriods": 3,
+        "id": "pickup:5:-16027",
+        "playerId": -16027,
+        "player": "Buccaneers D/ST",
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "faab": 2,
+        "totalPoints": 20,
+        "starterPoints": 0,
+        "scoredPeriods": 2,
         "coverage": "complete"
       },
       {
@@ -7101,6 +7204,20 @@
         "totalPoints": 19,
         "starterPoints": 19,
         "scoredPeriods": 2,
+        "coverage": "partial"
+      },
+      {
+        "id": "pickup:10:4686361",
+        "playerId": 4686361,
+        "player": "Cam Little",
+        "teamId": 10,
+        "team": "Pasta Holy Trinity ",
+        "manager": "Blake",
+        "ownerId": "owner:blake",
+        "faab": 0,
+        "totalPoints": 18,
+        "starterPoints": 18,
+        "scoredPeriods": 2,
         "coverage": "complete"
       },
       {
@@ -7115,20 +7232,20 @@
         "totalPoints": 15.7,
         "starterPoints": 0,
         "scoredPeriods": 4,
-        "coverage": "complete"
+        "coverage": "partial"
       },
       {
-        "id": "pickup:10:4686361",
-        "playerId": 4686361,
-        "player": "Cam Little",
-        "teamId": 10,
-        "team": "Pasta Holy Trinity ",
-        "manager": "Blake",
-        "ownerId": "owner:blake",
-        "faab": 0,
-        "totalPoints": 15,
-        "starterPoints": 15,
-        "scoredPeriods": 1,
+        "id": "pickup:5:4880281",
+        "playerId": 4880281,
+        "player": "Jordyn Tyson",
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "faab": 8,
+        "totalPoints": 14.6,
+        "starterPoints": 2,
+        "scoredPeriods": 3,
         "coverage": "complete"
       },
       {
@@ -7174,6 +7291,20 @@
         "coverage": "complete"
       },
       {
+        "id": "pickup:4:4575131",
+        "playerId": 4575131,
+        "player": "Jacory Croskey-Merritt",
+        "teamId": 4,
+        "team": "The Azz Train",
+        "manager": "Nick",
+        "ownerId": "owner:nick",
+        "faab": 7,
+        "totalPoints": 11.9,
+        "starterPoints": 11.9,
+        "scoredPeriods": 1,
+        "coverage": "complete"
+      },
+      {
         "id": "pickup:9:3046439",
         "playerId": 3046439,
         "player": "Hunter Henry",
@@ -7202,20 +7333,6 @@
         "coverage": "partial"
       },
       {
-        "id": "pickup:5:4880281",
-        "playerId": 4880281,
-        "player": "Jordyn Tyson",
-        "teamId": 5,
-        "team": "8 Hole Reverend Rate",
-        "manager": "Mob",
-        "ownerId": "owner:mob",
-        "faab": 8,
-        "totalPoints": 8.8,
-        "starterPoints": 2,
-        "scoredPeriods": 2,
-        "coverage": "complete"
-      },
-      {
         "id": "pickup:5:4600981",
         "playerId": 4600981,
         "player": "Pat Bryant",
@@ -7239,6 +7356,20 @@
         "ownerId": "owner:jake",
         "faab": 20,
         "totalPoints": 8,
+        "starterPoints": 0,
+        "scoredPeriods": 1,
+        "coverage": "complete"
+      },
+      {
+        "id": "pickup:3:4429059",
+        "playerId": 4429059,
+        "player": "Woody Marks",
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "faab": 4,
+        "totalPoints": 7.9,
         "starterPoints": 0,
         "scoredPeriods": 1,
         "coverage": "complete"
@@ -7272,16 +7403,16 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:4:4612826",
-        "playerId": 4612826,
-        "player": "Ladd McConkey",
-        "teamId": 4,
-        "team": "The Azz Train",
-        "manager": "Nick",
-        "ownerId": "owner:nick",
-        "faab": 19,
-        "totalPoints": 5.8,
-        "starterPoints": 5.8,
+        "id": "pickup:1:4710855",
+        "playerId": 4710855,
+        "player": "Konata Mumpfield",
+        "teamId": 1,
+        "team": "Unbridled Enthusiasm",
+        "manager": "Michael",
+        "ownerId": "owner:michael",
+        "faab": 4,
+        "totalPoints": 6.3,
+        "starterPoints": 0,
         "scoredPeriods": 1,
         "coverage": "complete"
       },
@@ -7326,6 +7457,20 @@
         "starterPoints": 0,
         "scoredPeriods": 1,
         "coverage": "partial"
+      },
+      {
+        "id": "pickup:3:4696044",
+        "playerId": 4696044,
+        "player": "Kaelon Black",
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "faab": 1,
+        "totalPoints": 4.7,
+        "starterPoints": 0,
+        "scoredPeriods": 2,
+        "coverage": "complete"
       },
       {
         "id": "pickup:6:4361411",
@@ -7398,15 +7543,15 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:5:-16027",
-        "playerId": -16027,
-        "player": "Buccaneers D/ST",
-        "teamId": 5,
-        "team": "8 Hole Reverend Rate",
-        "manager": "Mob",
-        "ownerId": "owner:mob",
-        "faab": 2,
-        "totalPoints": 2,
+        "id": "pickup:6:3116164",
+        "playerId": 3116164,
+        "player": "Mike Gesicki",
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "faab": 0,
+        "totalPoints": 2.2,
         "starterPoints": 0,
         "scoredPeriods": 1,
         "coverage": "complete"
@@ -7426,20 +7571,6 @@
         "coverage": "complete"
       },
       {
-        "id": "pickup:3:4696044",
-        "playerId": 4696044,
-        "player": "Kaelon Black",
-        "teamId": 3,
-        "team": "Right Reverend Raisins ",
-        "manager": "Rich",
-        "ownerId": "owner:rich",
-        "faab": 1,
-        "totalPoints": 0.6,
-        "starterPoints": 0,
-        "scoredPeriods": 1,
-        "coverage": "complete"
-      },
-      {
         "id": "pickup:1:4360078",
         "playerId": 4360078,
         "player": "Alec Pierce",
@@ -7450,7 +7581,7 @@
         "faab": 3,
         "totalPoints": 0,
         "starterPoints": 0,
-        "scoredPeriods": 9,
+        "scoredPeriods": 10,
         "coverage": "complete"
       },
       {
@@ -7494,6 +7625,20 @@
         "starterPoints": 0,
         "scoredPeriods": 4,
         "coverage": "partial"
+      },
+      {
+        "id": "pickup:5:4360516",
+        "playerId": 4360516,
+        "player": "Tyrone Tracy Jr.",
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "faab": 0,
+        "totalPoints": 0,
+        "starterPoints": 0,
+        "scoredPeriods": 1,
+        "coverage": "complete"
       }
     ],
     "trades": []
@@ -7514,7 +7659,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "captured": [
         1,
@@ -7528,7 +7674,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "missing": []
     },
@@ -7791,91 +7938,122 @@
           "points": 48.2
         },
         "available": true
+      },
+      {
+        "week": 13,
+        "highestTeamScore": {
+          "teamId": 7,
+          "score": 161.12
+        },
+        "largestMargin": {
+          "teamIds": [
+            9,
+            7
+          ],
+          "margin": 42.66
+        },
+        "topPlayer": {
+          "teamId": 8,
+          "playerId": 4262921,
+          "player": "Justin Jefferson",
+          "points": 40.9
+        },
+        "available": true
       }
     ],
     "allPlayLuck": [
       {
         "teamId": 1,
-        "allPlayWins": 66,
-        "allPlayLosses": 42,
+        "allPlayWins": 72,
+        "allPlayLosses": 45,
         "allPlayTies": 0,
-        "weeks": 12,
-        "allPlayPct": 0.61
+        "weeks": 13,
+        "allPlayPct": 0.62
       },
       {
         "teamId": 2,
-        "allPlayWins": 65,
-        "allPlayLosses": 43,
+        "allPlayWins": 66,
+        "allPlayLosses": 51,
         "allPlayTies": 0,
-        "weeks": 12,
-        "allPlayPct": 0.6
+        "weeks": 13,
+        "allPlayPct": 0.56
       },
       {
         "teamId": 3,
-        "allPlayWins": 54,
-        "allPlayLosses": 54,
+        "allPlayWins": 61,
+        "allPlayLosses": 56,
         "allPlayTies": 0,
-        "weeks": 12,
-        "allPlayPct": 0.5
+        "weeks": 13,
+        "allPlayPct": 0.52
       },
       {
         "teamId": 4,
-        "allPlayWins": 34,
-        "allPlayLosses": 74,
+        "allPlayWins": 36,
+        "allPlayLosses": 81,
         "allPlayTies": 0,
-        "weeks": 12,
+        "weeks": 13,
         "allPlayPct": 0.31
       },
       {
         "teamId": 5,
-        "allPlayWins": 71,
-        "allPlayLosses": 37,
+        "allPlayWins": 79,
+        "allPlayLosses": 38,
         "allPlayTies": 0,
-        "weeks": 12,
-        "allPlayPct": 0.66
+        "weeks": 13,
+        "allPlayPct": 0.68
       },
       {
         "teamId": 6,
         "allPlayWins": 56,
-        "allPlayLosses": 51,
+        "allPlayLosses": 60,
         "allPlayTies": 1,
-        "weeks": 12,
-        "allPlayPct": 0.52
+        "weeks": 13,
+        "allPlayPct": 0.48
       },
       {
         "teamId": 7,
-        "allPlayWins": 54,
+        "allPlayWins": 63,
         "allPlayLosses": 54,
         "allPlayTies": 0,
-        "weeks": 12,
-        "allPlayPct": 0.5
+        "weeks": 13,
+        "allPlayPct": 0.54
       },
       {
         "teamId": 8,
-        "allPlayWins": 29,
-        "allPlayLosses": 78,
+        "allPlayWins": 32,
+        "allPlayLosses": 84,
         "allPlayTies": 1,
-        "weeks": 12,
-        "allPlayPct": 0.27
+        "weeks": 13,
+        "allPlayPct": 0.28
       },
       {
         "teamId": 9,
-        "allPlayWins": 50,
-        "allPlayLosses": 58,
+        "allPlayWins": 54,
+        "allPlayLosses": 63,
         "allPlayTies": 0,
-        "weeks": 12,
+        "weeks": 13,
         "allPlayPct": 0.46
       },
       {
         "teamId": 10,
-        "allPlayWins": 60,
-        "allPlayLosses": 48,
+        "allPlayWins": 65,
+        "allPlayLosses": 52,
         "allPlayTies": 0,
-        "weeks": 12,
+        "weeks": 13,
         "allPlayPct": 0.56
       }
     ],
     "rivalrySpotlight": [
+      {
+        "teamIds": [
+          "7",
+          "9"
+        ],
+        "games": 2,
+        "margin": 95.66000000000003,
+        "wins": 2,
+        "ties": 0
+      },
       {
         "teamIds": [
           "4",
@@ -7968,6 +8146,16 @@
       },
       {
         "teamIds": [
+          "5",
+          "6"
+        ],
+        "games": 2,
+        "margin": 39.17999999999998,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "teamIds": [
           "1",
           "7"
         ],
@@ -8018,11 +8206,31 @@
       },
       {
         "teamIds": [
+          "3",
+          "8"
+        ],
+        "games": 2,
+        "margin": 20.60000000000001,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "teamIds": [
           "2",
           "9"
         ],
         "games": 2,
         "margin": 20.060000000000016,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "teamIds": [
+          "1",
+          "10"
+        ],
+        "games": 2,
+        "margin": 13.900000000000006,
         "wins": 2,
         "ties": 0
       },
@@ -8043,16 +8251,6 @@
         ],
         "games": 1,
         "margin": 110.28,
-        "wins": 1,
-        "ties": 0
-      },
-      {
-        "teamIds": [
-          "7",
-          "9"
-        ],
-        "games": 1,
-        "margin": 53.000000000000014,
         "wins": 1,
         "ties": 0
       },
@@ -8168,16 +8366,6 @@
       },
       {
         "teamIds": [
-          "1",
-          "10"
-        ],
-        "games": 1,
-        "margin": 11.680000000000007,
-        "wins": 1,
-        "ties": 0
-      },
-      {
-        "teamIds": [
           "10",
           "8"
         ],
@@ -8213,16 +8401,6 @@
         ],
         "games": 1,
         "margin": 6.840000000000003,
-        "wins": 1,
-        "ties": 0
-      },
-      {
-        "teamIds": [
-          "3",
-          "8"
-        ],
-        "games": 1,
-        "margin": 6.800000000000011,
         "wins": 1,
         "ties": 0
       },
@@ -8268,16 +8446,6 @@
       },
       {
         "teamIds": [
-          "5",
-          "6"
-        ],
-        "games": 1,
-        "margin": 4.3799999999999955,
-        "wins": 1,
-        "ties": 0
-      },
-      {
-        "teamIds": [
           "10",
           "3"
         ],
@@ -8293,6 +8461,16 @@
         ],
         "games": 1,
         "margin": 2.5400000000000063,
+        "wins": 1,
+        "ties": 0
+      },
+      {
+        "teamIds": [
+          "2",
+          "4"
+        ],
+        "games": 1,
+        "margin": 2.1000000000000085,
         "wins": 1,
         "ties": 0
       },
@@ -8320,82 +8498,82 @@
     "trends": [
       {
         "teamId": 1,
-        "games": 12,
-        "average": 139.19,
-        "recentAverage": 132.87,
-        "delta": -6.32,
+        "games": 13,
+        "average": 137.78,
+        "recentAverage": 116.89,
+        "delta": -20.88,
         "state": "COLD"
       },
       {
         "teamId": 2,
-        "games": 12,
-        "average": 137.66,
-        "recentAverage": 155.9,
-        "delta": 18.24,
-        "state": "HOT"
-      },
-      {
-        "teamId": 3,
-        "games": 12,
-        "average": 133.49,
-        "recentAverage": 132.95,
-        "delta": -0.54,
+        "games": 13,
+        "average": 134.86,
+        "recentAverage": 139.22,
+        "delta": 4.36,
         "state": "STEADY"
       },
       {
+        "teamId": 3,
+        "games": 13,
+        "average": 132.83,
+        "recentAverage": 120.63,
+        "delta": -12.2,
+        "state": "COLD"
+      },
+      {
         "teamId": 4,
-        "games": 12,
-        "average": 118.49,
-        "recentAverage": 127.11,
-        "delta": 8.62,
+        "games": 13,
+        "average": 117.33,
+        "recentAverage": 122.64,
+        "delta": 5.31,
         "state": "HOT"
       },
       {
         "teamId": 5,
-        "games": 12,
-        "average": 143.52,
-        "recentAverage": 148.46,
-        "delta": 4.94,
+        "games": 13,
+        "average": 142.57,
+        "recentAverage": 142.72,
+        "delta": 0.15,
         "state": "STEADY"
       },
       {
         "teamId": 6,
-        "games": 12,
-        "average": 134.16,
-        "recentAverage": 142.08,
-        "delta": 7.92,
-        "state": "HOT"
+        "games": 13,
+        "average": 131.25,
+        "recentAverage": 118.61,
+        "delta": -12.64,
+        "state": "COLD"
       },
       {
         "teamId": 7,
-        "games": 12,
-        "average": 131.76,
-        "recentAverage": 126.49,
-        "delta": -5.27,
-        "state": "COLD"
+        "games": 13,
+        "average": 134.02,
+        "recentAverage": 134.85,
+        "delta": 0.82,
+        "state": "STEADY"
       },
       {
         "teamId": 8,
-        "games": 12,
-        "average": 114.85,
-        "recentAverage": 98.07,
-        "delta": -16.78,
-        "state": "COLD"
+        "games": 13,
+        "average": 114.56,
+        "recentAverage": 110.04,
+        "delta": -4.52,
+        "state": "STEADY"
       },
       {
         "teamId": 9,
-        "games": 12,
-        "average": 129.09,
-        "recentAverage": 129.47,
-        "delta": 0.38,
+        "games": 13,
+        "average": 128.27,
+        "recentAverage": 127.6,
+        "delta": -0.67,
         "state": "STEADY"
       },
       {
         "teamId": 10,
-        "games": 12,
-        "average": 139.07,
-        "recentAverage": 151.84,
-        "delta": 12.77,
+        "games": 13,
+        "average": 137.49,
+        "recentAverage": 152.15,
+        "delta": 14.65,
         "state": "HOT"
       }
     ],
@@ -16079,6 +16257,646 @@
           }
         ],
         "available": true
+      },
+      {
+        "teamId": 1,
+        "week": 13,
+        "actual": 120.84,
+        "optimal": 125.24,
+        "regret": 4.4,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 3915511,
+            "player": "Joe Burrow",
+            "points": 10.24
+          },
+          {
+            "slot": 2,
+            "playerId": 4373626,
+            "player": "Tyler Allgeier",
+            "points": 21.8
+          },
+          {
+            "slot": 2,
+            "playerId": 4685702,
+            "player": "Quinshon Judkins",
+            "points": 10.4
+          },
+          {
+            "slot": 4,
+            "playerId": 4710855,
+            "player": "Konata Mumpfield",
+            "points": 6.3
+          },
+          {
+            "slot": 4,
+            "playerId": 4362628,
+            "player": "Ja'Marr Chase",
+            "points": 29.2
+          },
+          {
+            "slot": 6,
+            "playerId": 4360248,
+            "player": "Kyle Pitts Sr.",
+            "points": 7.4
+          },
+          {
+            "slot": 16,
+            "playerId": -16002,
+            "player": "Bills D/ST",
+            "points": 12
+          },
+          {
+            "slot": 17,
+            "playerId": 3917232,
+            "player": "Tyler Bass",
+            "points": 7
+          },
+          {
+            "slot": 23,
+            "playerId": 4241389,
+            "player": "CeeDee Lamb",
+            "points": 20.9
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 2,
+        "week": 13,
+        "actual": 101.32,
+        "optimal": 102.12,
+        "regret": 0.8,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 2577417,
+            "player": "Dak Prescott",
+            "points": 9.82
+          },
+          {
+            "slot": 2,
+            "playerId": 4379399,
+            "player": "James Cook III",
+            "points": 14.3
+          },
+          {
+            "slot": 2,
+            "playerId": 4362238,
+            "player": "Chase Brown",
+            "points": 10.3
+          },
+          {
+            "slot": 4,
+            "playerId": 4429205,
+            "player": "Jordan Addison",
+            "points": 6.1
+          },
+          {
+            "slot": 4,
+            "playerId": 2976212,
+            "player": "Stefon Diggs",
+            "points": 6
+          },
+          {
+            "slot": 6,
+            "playerId": 3040151,
+            "player": "George Kittle",
+            "points": 14.8
+          },
+          {
+            "slot": 16,
+            "playerId": -16023,
+            "player": "Steelers D/ST",
+            "points": 15
+          },
+          {
+            "slot": 17,
+            "playerId": 5082424,
+            "player": "Dominic Zvada",
+            "points": 5
+          },
+          {
+            "slot": 23,
+            "playerId": 4596448,
+            "player": "Bucky Irving",
+            "points": 20.8
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 3,
+        "week": 13,
+        "actual": 124.88,
+        "optimal": 159.48,
+        "regret": 34.6,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 3918298,
+            "player": "Josh Allen",
+            "points": 25.68
+          },
+          {
+            "slot": 2,
+            "playerId": 4429096,
+            "player": "Blake Corum",
+            "points": 13
+          },
+          {
+            "slot": 2,
+            "playerId": 4426385,
+            "player": "Zach Charbonnet",
+            "points": 26.5
+          },
+          {
+            "slot": 4,
+            "playerId": 4248528,
+            "player": "Christian Watson",
+            "points": 20.3
+          },
+          {
+            "slot": 4,
+            "playerId": 4685278,
+            "player": "Luther Burden III",
+            "points": 8.5
+          },
+          {
+            "slot": 6,
+            "playerId": 4361050,
+            "player": "Isaiah Likely",
+            "points": 18.7
+          },
+          {
+            "slot": 16,
+            "playerId": -16007,
+            "player": "Broncos D/ST",
+            "points": 18
+          },
+          {
+            "slot": 17,
+            "playerId": 3953687,
+            "player": "Brandon Aubrey",
+            "points": 4
+          },
+          {
+            "slot": 23,
+            "playerId": 3117251,
+            "player": "Christian McCaffrey",
+            "points": 24.8
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 4,
+        "week": 13,
+        "actual": 103.42,
+        "optimal": 126.02,
+        "regret": 22.6,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 4432577,
+            "player": "C.J. Stroud",
+            "points": 13.82
+          },
+          {
+            "slot": 2,
+            "playerId": 4608686,
+            "player": "Kyle Monangai",
+            "points": 7.8
+          },
+          {
+            "slot": 2,
+            "playerId": 4575131,
+            "player": "Jacory Croskey-Merritt",
+            "points": 11.9
+          },
+          {
+            "slot": 4,
+            "playerId": 4870653,
+            "player": "KC Concepcion",
+            "points": 17.4
+          },
+          {
+            "slot": 4,
+            "playerId": 4612826,
+            "player": "Ladd McConkey",
+            "points": 17.2
+          },
+          {
+            "slot": 6,
+            "playerId": 4385690,
+            "player": "Dalton Kincaid",
+            "points": 14.1
+          },
+          {
+            "slot": 16,
+            "playerId": -16005,
+            "player": "Browns D/ST",
+            "points": 19
+          },
+          {
+            "slot": 17,
+            "playerId": 4567104,
+            "player": "Will Reichard",
+            "points": 14
+          },
+          {
+            "slot": 23,
+            "playerId": 4036133,
+            "player": "T.J. Hockenson",
+            "points": 10.8
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 5,
+        "week": 13,
+        "actual": 131.2,
+        "optimal": 149.5,
+        "regret": 18.3,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 4360698,
+            "player": "Joe Milton III",
+            "points": 13.8
+          },
+          {
+            "slot": 2,
+            "playerId": 3042519,
+            "player": "Aaron Jones Sr.",
+            "points": 16.8
+          },
+          {
+            "slot": 2,
+            "playerId": 4429795,
+            "player": "Jahmyr Gibbs",
+            "points": 23.5
+          },
+          {
+            "slot": 4,
+            "playerId": 3916433,
+            "player": "Jakobi Meyers",
+            "points": 17.3
+          },
+          {
+            "slot": 4,
+            "playerId": 4567750,
+            "player": "Emeka Egbuka",
+            "points": 10.7
+          },
+          {
+            "slot": 6,
+            "playerId": 4576297,
+            "player": "AJ Barner",
+            "points": 16.6
+          },
+          {
+            "slot": 16,
+            "playerId": -16027,
+            "player": "Buccaneers D/ST",
+            "points": 18
+          },
+          {
+            "slot": 17,
+            "playerId": 3150744,
+            "player": "Chase McLaughlin",
+            "points": 10
+          },
+          {
+            "slot": 23,
+            "playerId": 4426502,
+            "player": "Drake London",
+            "points": 22.8
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 6,
+        "week": 13,
+        "actual": 96.4,
+        "optimal": 103.6,
+        "regret": 7.2,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 3139477,
+            "player": "Patrick Mahomes",
+            "points": 11.2
+          },
+          {
+            "slot": 2,
+            "playerId": 4360569,
+            "player": "Jordan Mason",
+            "points": 11.5
+          },
+          {
+            "slot": 2,
+            "playerId": 4239996,
+            "player": "Travis Etienne Jr.",
+            "points": 13.4
+          },
+          {
+            "slot": 4,
+            "playerId": 4374302,
+            "player": "Amon-Ra St. Brown",
+            "points": 12.1
+          },
+          {
+            "slot": 4,
+            "playerId": 4701936,
+            "player": "Matthew Golden",
+            "points": 25.6
+          },
+          {
+            "slot": 6,
+            "playerId": 4367209,
+            "player": "Greg Dulcich",
+            "points": 4
+          },
+          {
+            "slot": 16,
+            "playerId": -16014,
+            "player": "Rams D/ST",
+            "points": 13
+          },
+          {
+            "slot": 17,
+            "playerId": 2971573,
+            "player": "Ka'imi Fairbairn",
+            "points": 4
+          },
+          {
+            "slot": 23,
+            "playerId": 4432708,
+            "player": "Marvin Harrison Jr.",
+            "points": 8.8
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 7,
+        "week": 13,
+        "actual": 161.12,
+        "optimal": 161.12,
+        "regret": 0,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 4361741,
+            "player": "Brock Purdy",
+            "points": 37.32
+          },
+          {
+            "slot": 2,
+            "playerId": 3916148,
+            "player": "Tony Pollard",
+            "points": 11.7
+          },
+          {
+            "slot": 2,
+            "playerId": 4430807,
+            "player": "Bijan Robinson",
+            "points": 15.2
+          },
+          {
+            "slot": 4,
+            "playerId": 4431299,
+            "player": "Rome Odunze",
+            "points": 29.9
+          },
+          {
+            "slot": 4,
+            "playerId": 2991662,
+            "player": "Mack Hollins",
+            "points": 9.2
+          },
+          {
+            "slot": 6,
+            "playerId": 4361307,
+            "player": "Trey McBride",
+            "points": 13.4
+          },
+          {
+            "slot": 16,
+            "playerId": -16021,
+            "player": "Eagles D/ST",
+            "points": 14
+          },
+          {
+            "slot": 17,
+            "playerId": 4689936,
+            "player": "Jake Bates",
+            "points": 8
+          },
+          {
+            "slot": 23,
+            "playerId": 4685472,
+            "player": "Tetairoa McMillan",
+            "points": 22.4
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 8,
+        "week": 13,
+        "actual": 111.08,
+        "optimal": 149.28,
+        "regret": 38.2,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 14880,
+            "player": "Kirk Cousins",
+            "points": 25.68
+          },
+          {
+            "slot": 2,
+            "playerId": 3929630,
+            "player": "Saquon Barkley",
+            "points": 23.8
+          },
+          {
+            "slot": 2,
+            "playerId": 4035538,
+            "player": "David Montgomery",
+            "points": 7.9
+          },
+          {
+            "slot": 4,
+            "playerId": 4262921,
+            "player": "Justin Jefferson",
+            "points": 40.9
+          },
+          {
+            "slot": 4,
+            "playerId": 4595348,
+            "player": "Malik Nabers",
+            "points": 4.7
+          },
+          {
+            "slot": 6,
+            "playerId": 4572680,
+            "player": "Tucker Kraft",
+            "points": 3.7
+          },
+          {
+            "slot": 16,
+            "playerId": -16009,
+            "player": "Packers D/ST",
+            "points": 19
+          },
+          {
+            "slot": 17,
+            "playerId": 17372,
+            "player": "Chris Boswell",
+            "points": 7
+          },
+          {
+            "slot": 23,
+            "playerId": 4688813,
+            "player": "Josh Downs",
+            "points": 16.6
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 9,
+        "week": 13,
+        "actual": 118.46,
+        "optimal": 134.76,
+        "regret": 16.3,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 4431611,
+            "player": "Caleb Williams",
+            "points": 27.16
+          },
+          {
+            "slot": 2,
+            "playerId": 4569987,
+            "player": "Jaylen Warren",
+            "points": 11.7
+          },
+          {
+            "slot": 2,
+            "playerId": 4047365,
+            "player": "Josh Jacobs",
+            "points": 10.7
+          },
+          {
+            "slot": 4,
+            "playerId": 4871023,
+            "player": "Carnell Tate",
+            "points": 30.7
+          },
+          {
+            "slot": 4,
+            "playerId": 4430878,
+            "player": "Jaxon Smith-Njigba",
+            "points": 5.2
+          },
+          {
+            "slot": 6,
+            "playerId": 4685504,
+            "player": "Sam Roush",
+            "points": 0
+          },
+          {
+            "slot": 16,
+            "playerId": -16026,
+            "player": "Seahawks D/ST",
+            "points": 20
+          },
+          {
+            "slot": 17,
+            "playerId": 2473037,
+            "player": "Jason Myers",
+            "points": 13
+          },
+          {
+            "slot": 23,
+            "playerId": 4702555,
+            "player": "Jonah Coleman",
+            "points": 16.3
+          }
+        ],
+        "available": true
+      },
+      {
+        "teamId": 10,
+        "week": 13,
+        "actual": 118.62,
+        "optimal": 141.66,
+        "regret": 23.04,
+        "assignments": [
+          {
+            "slot": 0,
+            "playerId": 4036378,
+            "player": "Jordan Love",
+            "points": 29.76
+          },
+          {
+            "slot": 2,
+            "playerId": 4567048,
+            "player": "Kenneth Walker III",
+            "points": 19
+          },
+          {
+            "slot": 2,
+            "playerId": 4569173,
+            "player": "Rhamondre Stevenson",
+            "points": 15.6
+          },
+          {
+            "slot": 4,
+            "playerId": 4241478,
+            "player": "DeVonta Smith",
+            "points": 16
+          },
+          {
+            "slot": 4,
+            "playerId": 4373678,
+            "player": "Khalil Shakir",
+            "points": 20
+          },
+          {
+            "slot": 6,
+            "playerId": 5083076,
+            "player": "Harold Fannin Jr.",
+            "points": 11.1
+          },
+          {
+            "slot": 16,
+            "playerId": -16016,
+            "player": "Vikings D/ST",
+            "points": 14
+          },
+          {
+            "slot": 17,
+            "playerId": 4686361,
+            "player": "Cam Little",
+            "points": 3
+          },
+          {
+            "slot": 23,
+            "playerId": 4241416,
+            "player": "Chuba Hubbard",
+            "points": 13.2
+          }
+        ],
+        "available": true
       }
     ],
     "draftReport": [
@@ -19392,10 +20210,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4429795,
-        "seasonPoints": 329.4,
+        "seasonPoints": 352.9,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 329.4,
+        "performance": 352.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19408,10 +20226,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4430807,
-        "seasonPoints": 224,
+        "seasonPoints": 239.2,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 224,
+        "performance": 239.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19424,10 +20242,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 3117251,
-        "seasonPoints": 246.3,
+        "seasonPoints": 271.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 246.3,
+        "performance": 271.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19440,10 +20258,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4362628,
-        "seasonPoints": 204.4,
+        "seasonPoints": 233.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 204.4,
+        "performance": 233.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19472,10 +20290,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4430878,
-        "seasonPoints": 289.96,
+        "seasonPoints": 295.16,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 289.96,
+        "performance": 295.16,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19504,10 +20322,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4379399,
-        "seasonPoints": 206.8,
+        "seasonPoints": 221.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 206.8,
+        "performance": 221.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19520,10 +20338,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4262921,
-        "seasonPoints": 140.7,
+        "seasonPoints": 181.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 140.7,
+        "performance": 181.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19552,10 +20370,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4567048,
-        "seasonPoints": 196.4,
+        "seasonPoints": 215.4,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 196.4,
+        "performance": 215.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19568,10 +20386,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 3929630,
-        "seasonPoints": 72.9,
+        "seasonPoints": 96.7,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 72.9,
+        "performance": 96.7,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19584,10 +20402,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4362238,
-        "seasonPoints": 142.3,
+        "seasonPoints": 152.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 142.3,
+        "performance": 152.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19600,10 +20418,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 4374302,
-        "seasonPoints": 219.7,
+        "seasonPoints": 231.8,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 219.7,
+        "performance": 231.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19648,10 +20466,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4241389,
-        "seasonPoints": 272.6,
+        "seasonPoints": 293.5,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 272.6,
+        "performance": 293.5,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19664,10 +20482,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4685382,
-        "seasonPoints": 115.9,
+        "seasonPoints": 120.8,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 115.9,
+        "performance": 120.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19696,10 +20514,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4426502,
-        "seasonPoints": 155.3,
+        "seasonPoints": 178.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 155.3,
+        "performance": 178.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19728,10 +20546,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4361307,
-        "seasonPoints": 205,
+        "seasonPoints": 218.4,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 205,
+        "performance": 218.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19744,10 +20562,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4258173,
-        "seasonPoints": 147,
+        "seasonPoints": 151.5,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 147,
+        "performance": 151.5,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19760,10 +20578,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4361370,
-        "seasonPoints": 186.5,
+        "seasonPoints": 188.4,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 186.5,
+        "performance": 188.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19776,10 +20594,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 4361579,
-        "seasonPoints": 224.7,
+        "seasonPoints": 232.3,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 224.7,
+        "performance": 232.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19824,10 +20642,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4426354,
-        "seasonPoints": 183.3,
+        "seasonPoints": 188.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 183.3,
+        "performance": 188.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19840,10 +20658,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4430737,
-        "seasonPoints": 180.8,
+        "seasonPoints": 183.3,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 180.8,
+        "performance": 183.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19856,10 +20674,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4241478,
-        "seasonPoints": 121.1,
+        "seasonPoints": 137.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 121.1,
+        "performance": 137.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19872,10 +20690,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4612826,
-        "seasonPoints": 78.1,
+        "seasonPoints": 95.3,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 78.1,
+        "performance": 95.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19888,10 +20706,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4595348,
-        "seasonPoints": 167.4,
+        "seasonPoints": 172.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 167.4,
+        "performance": 172.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19920,10 +20738,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 4239996,
-        "seasonPoints": 56.8,
+        "seasonPoints": 70.2,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 56.8,
+        "performance": 70.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19952,10 +20770,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 4372016,
-        "seasonPoints": 101.4,
+        "seasonPoints": 112,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 101.4,
+        "performance": 112,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -19984,10 +20802,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 3918298,
-        "seasonPoints": 264.72,
+        "seasonPoints": 290.4,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 264.72,
+        "performance": 290.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20000,10 +20818,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4428331,
-        "seasonPoints": 94.6,
+        "seasonPoints": 103.8,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 94.6,
+        "performance": 103.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20016,10 +20834,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4259545,
-        "seasonPoints": 194.9,
+        "seasonPoints": 198.4,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 194.9,
+        "performance": 198.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20032,10 +20850,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4567750,
-        "seasonPoints": 102.2,
+        "seasonPoints": 112.9,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 102.2,
+        "performance": 112.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20048,10 +20866,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4685472,
-        "seasonPoints": 163.8,
+        "seasonPoints": 186.2,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 163.8,
+        "performance": 186.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20064,10 +20882,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4685278,
-        "seasonPoints": 147.1,
+        "seasonPoints": 155.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 147.1,
+        "performance": 155.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20080,10 +20898,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4685702,
-        "seasonPoints": 116.8,
+        "seasonPoints": 127.2,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 116.8,
+        "performance": 127.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20096,10 +20914,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 4569987,
-        "seasonPoints": 160.4,
+        "seasonPoints": 172.1,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 160.4,
+        "performance": 172.1,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20112,10 +20930,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4047365,
-        "seasonPoints": 43.8,
+        "seasonPoints": 54.5,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 43.8,
+        "performance": 54.5,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20128,10 +20946,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 3915416,
-        "seasonPoints": 105.5,
+        "seasonPoints": 113,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 105.5,
+        "performance": 113,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20144,10 +20962,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4596448,
-        "seasonPoints": 207.8,
+        "seasonPoints": 228.6,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 207.8,
+        "performance": 228.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20176,10 +20994,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 16737,
-        "seasonPoints": 117.8,
+        "seasonPoints": 127.2,
         "nameSource": "verified-draft-recap",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 117.8,
+        "performance": 127.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20208,10 +21026,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4035538,
-        "seasonPoints": 67.8,
+        "seasonPoints": 75.7,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 67.8,
+        "performance": 75.7,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20288,10 +21106,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 3915511,
-        "seasonPoints": 331.34,
+        "seasonPoints": 341.58,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 331.34,
+        "performance": 341.58,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20304,10 +21122,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4426388,
-        "seasonPoints": 148,
+        "seasonPoints": 151.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 148,
+        "performance": 151.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20368,10 +21186,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4431299,
-        "seasonPoints": 124,
+        "seasonPoints": 153.9,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 124,
+        "performance": 153.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20384,10 +21202,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4248528,
-        "seasonPoints": 200.1,
+        "seasonPoints": 220.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 200.1,
+        "performance": 220.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20432,10 +21250,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4871023,
-        "seasonPoints": 113.2,
+        "seasonPoints": 143.9,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 113.2,
+        "performance": 143.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20496,10 +21314,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4569173,
-        "seasonPoints": 157.2,
+        "seasonPoints": 172.8,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 157.2,
+        "performance": 172.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20544,10 +21362,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4430027,
-        "seasonPoints": 119.3,
+        "seasonPoints": 124.6,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 119.3,
+        "performance": 124.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20560,10 +21378,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 3139477,
-        "seasonPoints": 253.52,
+        "seasonPoints": 264.72,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 253.52,
+        "performance": 264.72,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20576,10 +21394,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4047650,
-        "seasonPoints": 107.1,
+        "seasonPoints": 117,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 107.1,
+        "performance": 117,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20624,10 +21442,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4568490,
-        "seasonPoints": 67.4,
+        "seasonPoints": 85,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 67.4,
+        "performance": 85,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20640,10 +21458,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 3916148,
-        "seasonPoints": 165.6,
+        "seasonPoints": 177.3,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 165.6,
+        "performance": 177.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20704,10 +21522,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 3953687,
-        "seasonPoints": 117,
+        "seasonPoints": 121,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 117,
+        "performance": 121,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20736,10 +21554,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 4432708,
-        "seasonPoints": 45.6,
+        "seasonPoints": 54.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 45.6,
+        "performance": 54.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20752,10 +21570,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4038815,
-        "seasonPoints": 55.9,
+        "seasonPoints": 56.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 55.9,
+        "performance": 56.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20768,10 +21586,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 4575131,
-        "seasonPoints": 46.4,
+        "seasonPoints": 58.3,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 46.4,
+        "performance": 58.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20784,10 +21602,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4429205,
-        "seasonPoints": 53.9,
+        "seasonPoints": 60,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 53.9,
+        "performance": 60,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20800,10 +21618,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4688813,
-        "seasonPoints": 102.6,
+        "seasonPoints": 119.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 102.6,
+        "performance": 119.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20832,10 +21650,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4429096,
-        "seasonPoints": 140.9,
+        "seasonPoints": 153.9,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 140.9,
+        "performance": 153.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20848,10 +21666,10 @@
         "manager": "Min",
         "keeper": false,
         "playerId": 4572680,
-        "seasonPoints": 96.7,
+        "seasonPoints": 100.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 96.7,
+        "performance": 100.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20864,10 +21682,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 2577417,
-        "seasonPoints": 315.3,
+        "seasonPoints": 325.12,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 315.3,
+        "performance": 325.12,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20880,10 +21698,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 4701936,
-        "seasonPoints": 180.8,
+        "seasonPoints": 206.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 180.8,
+        "performance": 206.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20912,10 +21730,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 5083076,
-        "seasonPoints": 92.8,
+        "seasonPoints": 103.9,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 92.8,
+        "performance": 103.9,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20928,10 +21746,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4360248,
-        "seasonPoints": 82.9,
+        "seasonPoints": 90.3,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 82.9,
+        "performance": 90.3,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20944,10 +21762,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": -16034,
-        "seasonPoints": 137,
+        "seasonPoints": 149,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 137,
+        "performance": 149,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20960,10 +21778,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 3916433,
-        "seasonPoints": 59.5,
+        "seasonPoints": 76.8,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 59.5,
+        "performance": 76.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20976,10 +21794,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 3042519,
-        "seasonPoints": 120.7,
+        "seasonPoints": 137.5,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 120.7,
+        "performance": 137.5,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -20992,10 +21810,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4373678,
-        "seasonPoints": 25.6,
+        "seasonPoints": 45.6,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 25.6,
+        "performance": 45.6,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21008,10 +21826,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 3040151,
-        "seasonPoints": 159.6,
+        "seasonPoints": 174.4,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 159.6,
+        "performance": 174.4,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21024,10 +21842,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4361050,
-        "seasonPoints": 165,
+        "seasonPoints": 183.7,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 165,
+        "performance": 183.7,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21056,10 +21874,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 4360569,
-        "seasonPoints": 37.5,
+        "seasonPoints": 49,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 37.5,
+        "performance": 49,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21072,10 +21890,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4608686,
-        "seasonPoints": 77,
+        "seasonPoints": 84.8,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 77,
+        "performance": 84.8,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21104,10 +21922,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 4426348,
-        "seasonPoints": 178.12,
+        "seasonPoints": 178.52,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 178.12,
+        "performance": 178.52,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21136,10 +21954,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4241416,
-        "seasonPoints": 250.8,
+        "seasonPoints": 264,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 250.8,
+        "performance": 264,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21200,10 +22018,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": -16014,
-        "seasonPoints": 162,
+        "seasonPoints": 175,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 162,
+        "performance": 175,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21216,10 +22034,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": 4870795,
-        "seasonPoints": 19.1,
+        "seasonPoints": 24.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 19.1,
+        "performance": 24.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21264,10 +22082,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 15847,
-        "seasonPoints": 140.8,
+        "seasonPoints": 147.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 140.8,
+        "performance": 147.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21296,10 +22114,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": -16007,
-        "seasonPoints": 142,
+        "seasonPoints": 160,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 142,
+        "performance": 160,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21312,10 +22130,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4360310,
-        "seasonPoints": 247.12,
+        "seasonPoints": 257.68,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 247.12,
+        "performance": 257.68,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21328,10 +22146,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": 4361741,
-        "seasonPoints": 267.16,
+        "seasonPoints": 304.48,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 267.16,
+        "performance": 304.48,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21344,10 +22162,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4362619,
-        "seasonPoints": 21.8,
+        "seasonPoints": 25,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 21.8,
+        "performance": 25,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21392,10 +22210,10 @@
         "manager": "Gilguy",
         "keeper": false,
         "playerId": -16026,
-        "seasonPoints": 175,
+        "seasonPoints": 195,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 175,
+        "performance": 195,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21408,10 +22226,10 @@
         "manager": "Chris",
         "keeper": false,
         "playerId": 2971573,
-        "seasonPoints": 124,
+        "seasonPoints": 128,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 124,
+        "performance": 128,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21424,10 +22242,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": 2976212,
-        "seasonPoints": 132.7,
+        "seasonPoints": 138.7,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 132.7,
+        "performance": 138.7,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21456,10 +22274,10 @@
         "manager": "Blake",
         "keeper": false,
         "playerId": 4870653,
-        "seasonPoints": 57.8,
+        "seasonPoints": 75.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 57.8,
+        "performance": 75.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21504,10 +22322,10 @@
         "manager": "Jake",
         "keeper": false,
         "playerId": -16023,
-        "seasonPoints": 182,
+        "seasonPoints": 197,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 182,
+        "performance": 197,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21568,10 +22386,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": -16005,
-        "seasonPoints": 100,
+        "seasonPoints": 119,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 100,
+        "performance": 119,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21584,10 +22402,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4431611,
-        "seasonPoints": 173.98,
+        "seasonPoints": 201.14,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 173.98,
+        "performance": 201.14,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21600,10 +22418,10 @@
         "manager": "Nyle",
         "keeper": false,
         "playerId": -16021,
-        "seasonPoints": 36,
+        "seasonPoints": 50,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 36,
+        "performance": 50,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21616,10 +22434,10 @@
         "manager": "Mob",
         "keeper": false,
         "playerId": 4686361,
-        "seasonPoints": 92,
+        "seasonPoints": 95,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 92,
+        "performance": 95,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21664,10 +22482,10 @@
         "manager": "Rich",
         "keeper": false,
         "playerId": 4695883,
-        "seasonPoints": 61.2,
+        "seasonPoints": 63.2,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 61.2,
+        "performance": 63.2,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21680,10 +22498,10 @@
         "manager": "Michael",
         "keeper": false,
         "playerId": 4689936,
-        "seasonPoints": 49,
+        "seasonPoints": 57,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 49,
+        "performance": 57,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -21696,10 +22514,10 @@
         "manager": "Nick",
         "keeper": false,
         "playerId": 2473037,
-        "seasonPoints": 80,
+        "seasonPoints": 93,
         "nameSource": "espn-player-endpoint",
         "seasonPointsSource": "ESPN mMatchupScore",
-        "performance": 80,
+        "performance": 93,
         "performanceStatus": "AVAILABLE"
       },
       {
@@ -53532,9 +54350,7 @@
           23
         ],
         "source": "ESPN mRoster scoringPeriodId"
-      }
-    ],
-    "currentRosters": [
+      },
       {
         "teamId": 1,
         "week": 13,
@@ -53571,7 +54387,7 @@
             ],
             "lineupSlotId": 23,
             "status": "STARTER",
-            "points": 0
+            "points": 20.9
           },
           {
             "playerId": 4361370,
@@ -53789,7 +54605,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 11
+            "points": 12
           }
         ],
         "slots": [
@@ -53803,7 +54619,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 2,
@@ -53856,7 +54672,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 5.3
           },
           {
             "playerId": 4429615,
@@ -53953,7 +54769,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 9.82
           },
           {
             "playerId": 4426348,
@@ -54070,7 +54886,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 3,
@@ -54184,7 +55000,7 @@
             ],
             "lineupSlotId": 17,
             "status": "STARTER",
-            "points": 0
+            "points": 4
           },
           {
             "playerId": 4361050,
@@ -54245,7 +55061,7 @@
             ],
             "lineupSlotId": 23,
             "status": "STARTER",
-            "points": 0
+            "points": 26.5
           },
           {
             "playerId": 4429096,
@@ -54325,7 +55141,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 4,
@@ -54362,7 +55178,7 @@
             ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
+            "points": 7.6
           },
           {
             "playerId": 4372016,
@@ -54597,7 +55413,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 5,
@@ -54823,7 +55639,7 @@
             ],
             "lineupSlotId": 6,
             "status": "STARTER",
-            "points": 0
+            "points": 16.6
           },
           {
             "playerId": 4360698,
@@ -54864,7 +55680,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 6,
@@ -55135,7 +55951,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 7,
@@ -55405,7 +56221,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 8,
@@ -55636,7 +56452,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 6.28
           },
           {
             "playerId": -16009,
@@ -55676,7 +56492,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 9,
@@ -55697,7 +56513,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 5.2
           },
           {
             "playerId": 4890973,
@@ -55810,7 +56626,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 20
           },
           {
             "playerId": 4702555,
@@ -55936,7 +56752,7 @@
             ],
             "lineupSlotId": 17,
             "status": "STARTER",
-            "points": 0
+            "points": 13
           }
         ],
         "slots": [
@@ -55950,7 +56766,7 @@
           17,
           23
         ],
-        "source": "ESPN mRoster"
+        "source": "ESPN mRoster scoringPeriodId"
       },
       {
         "teamId": 10,
@@ -56205,9 +57021,2683 @@
           17,
           23
         ],
+        "source": "ESPN mRoster scoringPeriodId"
+      }
+    ],
+    "currentRosters": [
+      {
+        "teamId": 1,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4362628,
+            "player": "Ja'Marr Chase",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4241389,
+            "player": "CeeDee Lamb",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4361370,
+            "player": "Chris Olave",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4696981,
+            "player": "Cam Skattebo",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4685702,
+            "player": "Quinshon Judkins",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3915511,
+            "player": "Joe Burrow",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4360248,
+            "player": "Kyle Pitts Sr.",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16030,
+            "player": "Jaguars D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360078,
+            "player": "Alec Pierce",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4426388,
+            "player": "Jameson Williams",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3917232,
+            "player": "Tyler Bass",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4373626,
+            "player": "Tyler Allgeier",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685512,
+            "player": "Jadarian Price",
+            "position": "RB",
+            "eligibleSlots": [
+              25,
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4710855,
+            "player": "Konata Mumpfield",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4431545,
+            "player": "Will Shipley",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16002,
+            "player": "Bills D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 2,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4379399,
+            "player": "James Cook III",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4362238,
+            "player": "Chase Brown",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4426354,
+            "player": "George Pickens",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4429615,
+            "player": "Zay Flowers",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4596448,
+            "player": "Bucky Irving",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 16800,
+            "player": "Davante Adams",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4430027,
+            "player": "Sam LaPorta",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4429205,
+            "player": "Jordan Addison",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 2577417,
+            "player": "Dak Prescott",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4426348,
+            "player": "Jayden Daniels",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 2976212,
+            "player": "Stefon Diggs",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16023,
+            "player": "Steelers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16034,
+            "player": "Texans D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3040151,
+            "player": "George Kittle",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3116389,
+            "player": "Samaje Perine",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 5082424,
+            "player": "Dominic Zvada",
+            "position": "K",
+            "eligibleSlots": [
+              25,
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 3,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 3117251,
+            "player": "Christian McCaffrey",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685382,
+            "player": "Omarion Hampton",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4258173,
+            "player": "Nico Collins",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3918298,
+            "player": "Josh Allen",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685278,
+            "player": "Luther Burden III",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4248528,
+            "player": "Christian Watson",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3953687,
+            "player": "Brandon Aubrey",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4361050,
+            "player": "Isaiah Likely",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 15847,
+            "player": "Travis Kelce",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16007,
+            "player": "Broncos D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4426385,
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4429096,
+            "player": "Blake Corum",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4696044,
+            "player": "Kaelon Black",
+            "position": "RB",
+            "eligibleSlots": [
+              25,
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4429059,
+            "player": "Woody Marks",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4695883,
+            "player": "Jalen Coker",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 4,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4426515,
+            "player": "Puka Nacua",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4361579,
+            "player": "Javonte Williams",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4372016,
+            "player": "Jaylen Waddle",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4385690,
+            "player": "Dalton Kincaid",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4432577,
+            "player": "C.J. Stroud",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4567104,
+            "player": "Will Reichard",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16005,
+            "player": "Browns D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4036133,
+            "player": "T.J. Hockenson",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4608686,
+            "player": "Kyle Monangai",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4047650,
+            "player": "DK Metcalf",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4870653,
+            "player": "KC Concepcion",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16012,
+            "player": "Chiefs D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3126486,
+            "player": "Deebo Samuel Sr.",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4612826,
+            "player": "Ladd McConkey",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4575131,
+            "player": "Jacory Croskey-Merritt",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4870795,
+            "player": "Makai Lemon",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 5,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4429795,
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4426502,
+            "player": "Drake London",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4432665,
+            "player": "Brock Bowers",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4259545,
+            "player": "D'Andre Swift",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4567750,
+            "player": "Emeka Egbuka",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3042519,
+            "player": "Aaron Jones Sr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360310,
+            "player": "Trevor Lawrence",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4880281,
+            "player": "Jordyn Tyson",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3916433,
+            "player": "Jakobi Meyers",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4832955,
+            "player": "Emmett Johnson",
+            "position": "RB",
+            "eligibleSlots": [
+              25,
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16027,
+            "player": "Buccaneers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360516,
+            "player": "Tyrone Tracy Jr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": -16025,
+            "player": "49ers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4576297,
+            "player": "AJ Barner",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4360698,
+            "player": "Joe Milton III",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3150744,
+            "player": "Chase McLaughlin",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 6,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4242335,
+            "player": "Jonathan Taylor",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4374302,
+            "player": "Amon-Ra St. Brown",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4427366,
+            "player": "Breece Hall",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4239996,
+            "player": "Travis Etienne Jr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3915416,
+            "player": "DJ Moore",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3139477,
+            "player": "Patrick Mahomes",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4701936,
+            "player": "Matthew Golden",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16014,
+            "player": "Rams D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 2971573,
+            "player": "Ka'imi Fairbairn",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4711533,
+            "player": "Ollie Gordon II",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4432708,
+            "player": "Marvin Harrison Jr.",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3116164,
+            "player": "Mike Gesicki",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360438,
+            "player": "Brandon Aiyuk",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360569,
+            "player": "Jordan Mason",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4568490,
+            "player": "RJ Harvey",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4367209,
+            "player": "Greg Dulcich",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 7,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4430807,
+            "player": "Bijan Robinson",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4047646,
+            "player": "A.J. Brown",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4361307,
+            "player": "Trey McBride",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4428331,
+            "player": "Rashee Rice",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685472,
+            "player": "Tetairoa McMillan",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4431299,
+            "player": "Rome Odunze",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3916148,
+            "player": "Tony Pollard",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4361741,
+            "player": "Brock Purdy",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685247,
+            "player": "Braelon Allen",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4038815,
+            "player": "Rico Dowdle",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4689936,
+            "player": "Jake Bates",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4882093,
+            "player": "Bhayshul Tuten",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 2991662,
+            "player": "Mack Hollins",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4429084,
+            "player": "Anthony Richardson Sr.",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4366031,
+            "player": "Tank Dell",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16021,
+            "player": "Eagles D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 8,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4262921,
+            "player": "Justin Jefferson",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3929630,
+            "player": "Saquon Barkley",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4430737,
+            "player": "Kyren Williams",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4595348,
+            "player": "Malik Nabers",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4239993,
+            "player": "Tee Higgins",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4035538,
+            "player": "David Montgomery",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4432620,
+            "player": "Parker Washington",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4688813,
+            "player": "Josh Downs",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4572680,
+            "player": "Tucker Kraft",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4710714,
+            "player": "De'Zhaun Stribling",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 14880,
+            "player": "Kirk Cousins",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4038441,
+            "player": "Justice Hill",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4362619,
+            "player": "Chris Rodriguez Jr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3912547,
+            "player": "Sam Darnold",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16009,
+            "player": "Packers D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 17372,
+            "player": "Chris Boswell",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 9,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 4430878,
+            "player": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4890973,
+            "player": "Ashton Jeanty",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4870808,
+            "player": "Jeremiyah Love",
+            "position": "RB",
+            "eligibleSlots": [
+              25,
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 4569618,
+            "player": "Garrett Wilson",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4047365,
+            "player": "Josh Jacobs",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4431459,
+            "player": "Tyler Warren",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4871023,
+            "player": "Carnell Tate",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16026,
+            "player": "Seahawks D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4702555,
+            "player": "Jonah Coleman",
+            "position": "RB",
+            "eligibleSlots": [
+              25,
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4431611,
+            "player": "Caleb Williams",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4569987,
+            "player": "Jaylen Warren",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 5081432,
+            "player": "Antonio Williams",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16004,
+            "player": "Bengals D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4682648,
+            "player": "Malachi Fields",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4685504,
+            "player": "Sam Roush",
+            "position": "TE",
+            "eligibleSlots": [
+              25,
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 2473037,
+            "player": "Jason Myers",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
+        "source": "ESPN mRoster"
+      },
+      {
+        "teamId": 10,
+        "week": 14,
+        "players": [
+          {
+            "playerId": 3043078,
+            "player": "Derrick Henry",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4567048,
+            "player": "Kenneth Walker III",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4241478,
+            "player": "DeVonta Smith",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 16737,
+            "player": "Mike Evans",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 4,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4723086,
+            "player": "Colston Loveland",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4569173,
+            "player": "Rhamondre Stevenson",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 23,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4241416,
+            "player": "Chuba Hubbard",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 2,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": -16016,
+            "player": "Vikings D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4036378,
+            "player": "Jordan Love",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4832800,
+            "player": "Denzel Boston",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 5083076,
+            "player": "Harold Fannin Jr.",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 6,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4686361,
+            "player": "Cam Little",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 3046779,
+            "player": "Jared Goff",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 0,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4879194,
+            "player": "Josh Cameron",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4373678,
+            "player": "Khalil Shakir",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          }
+        ],
+        "slots": [
+          0,
+          2,
+          2,
+          4,
+          4,
+          6,
+          16,
+          17,
+          23
+        ],
         "source": "ESPN mRoster"
       }
     ]
   },
-  "updatedAt": "2026-12-07T04:22:23.327Z"
+  "updatedAt": "2026-12-08T09:17:14.019Z"
 }
