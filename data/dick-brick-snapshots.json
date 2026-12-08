@@ -1384,7 +1384,9 @@
             "winProbability": 99.9
           }
         }
-      ]
+      ],
+      "finalizedAt": "2026-12-08T08:10:42.841Z",
+      "awardManager": "Jake"
     }
   ]
 }
