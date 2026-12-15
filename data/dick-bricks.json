@@ -12,11 +12,9 @@
       "team": "Dico Rowdle",
       "opponent": "Right Reverend Raisins",
       "opponentManager": "Rich",
-      "winProbability": 0,
-      "projectedPoints": 164.08,
+      "winProbability": null,
       "finalScore": "164.08–164.64",
-      "capturedAt": "2026-12-14T19:15:14.173Z",
-      "note": "Official commissioner override: The 0.56-Point Playoff Funeral. Gilguy scored the second-most points in the league, lost by 0.56, and was eliminated from playoff contention (commissioner confirmed). All five preliminary favorites won; official pre-MNF snapshot unavailable. Probability and projection are from the preliminary capture, not an official snapshot. Normal eligibility rule remains unchanged."
+      "note": "Official commissioner override: The 0.56-Point Playoff Funeral. Gilguy scored the second-most points in the league, lost by 0.56, and was eliminated from playoff contention (commissioner confirmed). All five preliminary favorites won; official pre-MNF snapshot unavailable. Preliminary capture at 2:15 PM ET showed 0% win probability and 164.08 projected points; not an official snapshot. Normal eligibility rule remains unchanged."
     },
     {
       "season": 2026,
@@ -41,10 +39,9 @@
       "team": "8 Hole Reverend Rate",
       "opponent": "Pasta Holy Trinity",
       "opponentManager": "Blake",
-      "winProbability": 2.1,
-      "projectedPoints": 177.02,
-      "capturedAt": "2026-12-01T00:55:00.099Z",
-      "note": "Official one-time commissioner exception: Excellence in Futility. Mob scored 177.02 points and still lost. The normal 50% eligibility threshold did not apply to this discretionary Week 12 award."
+      "winProbability": null,
+      "note": "Official one-time commissioner exception: Excellence in Futility. Mob scored 177.02 points and still lost. The normal 50% eligibility threshold did not apply to this discretionary Week 12 award. Official pre-MNF probability was 2.1%; retained here for historical context only.",
+      "finalScore": "177.02–214.22"
     },
     {
       "season": 2026,
