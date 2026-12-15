@@ -5,6 +5,21 @@
   "awards": [
     {
       "season": 2026,
+      "week": 14,
+      "status": "manual",
+      "managerId": "owner:gilguy",
+      "manager": "Gilguy",
+      "team": "Dico Rowdle",
+      "opponent": "Right Reverend Raisins",
+      "opponentManager": "Rich",
+      "winProbability": 0,
+      "projectedPoints": 164.08,
+      "finalScore": "164.08–164.64",
+      "capturedAt": "2026-12-14T19:15:14.173Z",
+      "note": "Official commissioner override: The 0.56-Point Playoff Funeral. Gilguy scored the second-most points in the league, lost by 0.56, and was eliminated from playoff contention (commissioner confirmed). All five preliminary favorites won; official pre-MNF snapshot unavailable. Probability and projection are from the preliminary capture, not an official snapshot. Normal eligibility rule remains unchanged."
+    },
+    {
+      "season": 2026,
       "week": 13,
       "status": "verified",
       "managerId": "owner:jake",
