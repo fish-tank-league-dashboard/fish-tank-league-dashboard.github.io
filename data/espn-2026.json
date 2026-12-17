@@ -3186,6 +3186,262 @@
     },
     "items": [
       {
+        "id": "espn:9e7b5042-bd5a-4a97-829c-d2a951dbd669:DROP:4367209:6",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4367209,
+        "player": "Player #4367209",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-16T08:22:31.449Z",
+        "completedAt": "2026-12-16T08:22:31.449Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:9e7b5042-bd5a-4a97-829c-d2a951dbd669:WAIVER:4372780:6",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4372780,
+        "player": "Tommy Tremble",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-16T08:22:31.449Z",
+        "completedAt": "2026-12-16T08:22:31.449Z",
+        "scoringPeriodId": 15,
+        "faab": 0
+      },
+      {
+        "id": "espn:66c404cf-6627-4138-bc74-c3c20a602807:DROP:-16021:7",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": -16021,
+        "player": "Eagles D/ST",
+        "position": null,
+        "teamId": 7,
+        "team": "The Blessed Sherpa ",
+        "manager": "Nyle",
+        "ownerId": "owner:nyle",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:66c404cf-6627-4138-bc74-c3c20a602807:WAIVER:-16012:7",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": -16012,
+        "player": "Chiefs D/ST",
+        "position": null,
+        "teamId": 7,
+        "team": "The Blessed Sherpa ",
+        "manager": "Nyle",
+        "ownerId": "owner:nyle",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": 0
+      },
+      {
+        "id": "espn:76211207-4fee-4244-8f8d-8268d3efeaab:DROP:4360569:6",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4360569,
+        "player": "Jordan Mason",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:76211207-4fee-4244-8f8d-8268d3efeaab:WAIVER:3912547:6",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 3912547,
+        "player": "Sam Darnold",
+        "position": null,
+        "teamId": 6,
+        "team": "Backup Meat",
+        "manager": "Chris",
+        "ownerId": "owner:chris",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": 0
+      },
+      {
+        "id": "espn:ad24ce4b-8366-4c00-83ba-fa5da2757c49:DROP:3150744:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 3150744,
+        "player": "Chase McLaughlin",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:ad24ce4b-8366-4c00-83ba-fa5da2757c49:WAIVER:3124679:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 3124679,
+        "player": "Jason Sanders",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.447Z",
+        "completedAt": "2026-12-16T08:22:31.447Z",
+        "scoringPeriodId": 15,
+        "faab": 3
+      },
+      {
+        "id": "espn:88973409-86f0-49b0-9b11-d9bb971fafb1:DROP:3116389:2",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 3116389,
+        "player": "Player #3116389",
+        "position": null,
+        "teamId": 2,
+        "team": "Serenity Now, Insanity Later",
+        "manager": "Jake",
+        "ownerId": "owner:jake",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:88973409-86f0-49b0-9b11-d9bb971fafb1:WAIVER:4430871:2",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4430871,
+        "player": "Sean Tucker",
+        "position": null,
+        "teamId": 2,
+        "team": "Serenity Now, Insanity Later",
+        "manager": "Jake",
+        "ownerId": "owner:jake",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": 5
+      },
+      {
+        "id": "espn:9067ba88-80a6-4bae-a0ba-8208b636e7b1:DROP:15818:3",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 15818,
+        "player": "Keenan Allen",
+        "position": null,
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:9067ba88-80a6-4bae-a0ba-8208b636e7b1:WAIVER:5220680:3",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 5220680,
+        "player": "Ted Hurst III",
+        "position": null,
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": 3
+      },
+      {
+        "id": "espn:b4117aed-97f9-48f5-9a32-1c659a5a93a1:DROP:4880281:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4880281,
+        "player": "Jordyn Tyson",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:b4117aed-97f9-48f5-9a32-1c659a5a93a1:WAIVER:4699354:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4699354,
+        "player": "Harrison Wallace III",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.446Z",
+        "completedAt": "2026-12-16T08:22:31.446Z",
+        "scoringPeriodId": 15,
+        "faab": 6
+      },
+      {
+        "id": "espn:9e9aa55a-2706-4f2b-8dc3-75e2ef854fd4:DROP:4837248:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4837248,
+        "player": "Fernando Mendoza",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.445Z",
+        "completedAt": "2026-12-16T08:22:31.445Z",
+        "scoringPeriodId": 15,
+        "faab": null
+      },
+      {
+        "id": "espn:9e9aa55a-2706-4f2b-8dc3-75e2ef854fd4:WAIVER:3052587:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 3052587,
+        "player": "Player #3052587",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-16T08:22:31.445Z",
+        "completedAt": "2026-12-16T08:22:31.445Z",
+        "scoringPeriodId": 15,
+        "faab": 7
+      },
+      {
         "id": "espn:dacab3dd-f1ee-4357-b272-34c385cc3342:DROP:4366031:7",
         "kind": "DROP",
         "type": "DROP",
@@ -60909,8 +61165,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -61035,8 +61291,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -61064,57 +61320,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
-            "playerId": 4710855,
-            "player": "Konata Mumpfield",
-            "position": "WR",
-            "eligibleSlots": [
-              3,
-              4,
-              5,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
-            "playerId": 4912274,
-            "player": "Sione Vaki",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": 4887558,
-            "player": "Emanuel Wilson",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
             "points": 0
           },
           {
@@ -61124,6 +61331,54 @@
             "eligibleSlots": [
               2,
               3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4601080,
+            "player": "Raheim Sanders",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4432710,
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4361411,
+            "player": "Pat Freiermuth",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
               23,
               7,
               20,
@@ -61179,7 +61434,7 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
+            "lineupSlotId": 2,
             "status": "STARTER",
             "points": 0
           },
@@ -61229,7 +61484,7 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
+            "lineupSlotId": 23,
             "status": "STARTER",
             "points": 0
           },
@@ -61354,22 +61609,6 @@
             "points": 0
           },
           {
-            "playerId": 3116389,
-            "player": "Samaje Perine",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 4688380,
             "player": "Cam Ward",
             "position": "QB",
@@ -61394,6 +61633,22 @@
             ],
             "lineupSlotId": 17,
             "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4430871,
+            "player": "Sean Tucker",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           }
         ],
@@ -61619,13 +61874,12 @@
             "points": 0
           },
           {
-            "playerId": 15818,
-            "player": "Keenan Allen",
-            "position": "WR",
+            "playerId": 4361529,
+            "player": "Isiah Pacheco",
+            "position": "RB",
             "eligibleSlots": [
+              2,
               3,
-              4,
-              5,
               23,
               7,
               20,
@@ -61636,12 +61890,14 @@
             "points": 0
           },
           {
-            "playerId": 4361529,
-            "player": "Isiah Pacheco",
-            "position": "RB",
+            "playerId": 5220680,
+            "player": "Ted Hurst III",
+            "position": "WR",
             "eligibleSlots": [
-              2,
+              25,
               3,
+              4,
+              5,
               23,
               7,
               20,
@@ -62052,24 +62308,6 @@
             "points": 0
           },
           {
-            "playerId": 4880281,
-            "player": "Jordyn Tyson",
-            "position": "WR",
-            "eligibleSlots": [
-              25,
-              3,
-              4,
-              5,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 3916433,
             "player": "Jakobi Meyers",
             "position": "WR",
@@ -62130,34 +62368,6 @@
             "points": 0
           },
           {
-            "playerId": 3150744,
-            "player": "Chase McLaughlin",
-            "position": "K",
-            "eligibleSlots": [
-              17,
-              20,
-              21
-            ],
-            "lineupSlotId": 17,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": 4837248,
-            "player": "Fernando Mendoza",
-            "position": "QB",
-            "eligibleSlots": [
-              25,
-              0,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 5081397,
             "player": "Dylan Sampson",
             "position": "RB",
@@ -62171,6 +62381,51 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3052587,
+            "player": "Baker Mayfield",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4699354,
+            "player": "Harrison Wallace III",
+            "position": "WR",
+            "eligibleSlots": [
+              25,
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 3124679,
+            "player": "Jason Sanders",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
             "points": 0
           }
         ],
@@ -62381,22 +62636,6 @@
             "points": 0
           },
           {
-            "playerId": 4360569,
-            "player": "Jordan Mason",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 4568490,
             "player": "RJ Harvey",
             "position": "RB",
@@ -62413,8 +62652,22 @@
             "points": 0
           },
           {
-            "playerId": 4367209,
-            "player": "Greg Dulcich",
+            "playerId": 3912547,
+            "player": "Sam Darnold",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4372780,
+            "player": "Tommy Tremble",
             "position": "TE",
             "eligibleSlots": [
               5,
@@ -62593,19 +62846,6 @@
             "points": 0
           },
           {
-            "playerId": 4689936,
-            "player": "Jake Bates",
-            "position": "K",
-            "eligibleSlots": [
-              17,
-              20,
-              21
-            ],
-            "lineupSlotId": 17,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4882093,
             "player": "Bhayshul Tuten",
             "position": "RB",
@@ -62633,19 +62873,6 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
-          },
-          {
-            "playerId": -16021,
-            "player": "Eagles D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
             "points": 0
           },
           {
@@ -62696,6 +62923,33 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16012,
+            "player": "Chiefs D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 5081335,
+            "player": "Drew Stevens",
+            "position": "K",
+            "eligibleSlots": [
+              25,
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
+            "status": "STARTER",
             "points": 0
           }
         ],
@@ -62778,8 +63032,8 @@
               20,
               21
             ],
-            "lineupSlotId": 4,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -62812,8 +63066,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 4,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -62898,22 +63152,6 @@
             "points": 0
           },
           {
-            "playerId": 4362619,
-            "player": "Chris Rodriguez Jr.",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": -16009,
             "player": "Packers D/ST",
             "position": "D/ST",
@@ -62958,6 +63196,22 @@
           {
             "playerId": 4576297,
             "player": "AJ Barner",
+            "position": "TE",
+            "eligibleSlots": [
+              5,
+              6,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 2573401,
+            "player": "Tyler Higbee",
             "position": "TE",
             "eligibleSlots": [
               5,
@@ -63518,5 +63772,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-16T05:02:48.303Z"
+  "updatedAt": "2026-12-17T13:41:54.976Z"
 }
