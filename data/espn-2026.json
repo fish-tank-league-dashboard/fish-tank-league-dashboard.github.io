@@ -3108,7 +3108,7 @@
       "a": "owner:mob",
       "al": "Mob",
       "at": "8 Hole Reverend Rate",
-      "as": 0,
+      "as": 17,
       "b": "owner:gilguy",
       "bl": "Gilguy",
       "bt": "Dico Rowdle",
@@ -3127,7 +3127,7 @@
       "b": "owner:blake",
       "bl": "Blake",
       "bt": "Pasta Holy Trinity ",
-      "bs": 0,
+      "bs": 15.6,
       "status": "LIVE",
       "aTeamId": 6,
       "bTeamId": 10
@@ -3138,7 +3138,7 @@
       "a": "owner:rich",
       "al": "Rich",
       "at": "Right Reverend Raisins ",
-      "as": 0,
+      "as": 28.2,
       "b": "owner:michael",
       "bl": "Michael",
       "bt": "Unbridled Enthusiasm",
@@ -3157,7 +3157,7 @@
       "b": "owner:jake",
       "bl": "Jake",
       "bt": "Serenity Now, Insanity Later",
-      "bs": 0,
+      "bs": 13.8,
       "status": "LIVE",
       "aTeamId": 8,
       "bTeamId": 2
@@ -3168,11 +3168,11 @@
       "a": "owner:nick",
       "al": "Nick",
       "at": "The Azz Train",
-      "as": 0,
+      "as": 13.8,
       "b": "owner:nyle",
       "bl": "Nyle",
       "bt": "The Blessed Sherpa ",
-      "bs": 0,
+      "bs": 28.58,
       "status": "LIVE",
       "aTeamId": 4,
       "bTeamId": 7
@@ -61606,7 +61606,7 @@
             ],
             "lineupSlotId": 6,
             "status": "STARTER",
-            "points": 0
+            "points": 13.8
           },
           {
             "playerId": 4688380,
@@ -61683,7 +61683,7 @@
             ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
+            "points": 28.2
           },
           {
             "playerId": 4685382,
@@ -61699,7 +61699,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 8.6
           },
           {
             "playerId": 4258173,
@@ -62113,7 +62113,7 @@
             ],
             "lineupSlotId": 23,
             "status": "STARTER",
-            "points": 0
+            "points": 9.5
           },
           {
             "playerId": 4612826,
@@ -62130,7 +62130,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 4.3
           },
           {
             "playerId": 4575131,
@@ -62365,7 +62365,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 0
+            "points": 17
           },
           {
             "playerId": 5081397,
@@ -62827,7 +62827,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 28.58
           },
           {
             "playerId": 4038815,
@@ -63272,8 +63272,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -63322,7 +63322,7 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
+            "lineupSlotId": 2,
             "status": "STARTER",
             "points": 0
           },
@@ -63386,7 +63386,7 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
+            "lineupSlotId": 23,
             "status": "STARTER",
             "points": 0
           },
@@ -63400,8 +63400,8 @@
               20,
               21
             ],
-            "lineupSlotId": 0,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -63416,8 +63416,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 2,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -63479,8 +63479,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 0,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -63583,7 +63583,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 15.6
           },
           {
             "playerId": 4723086,
@@ -63772,5 +63772,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17T13:41:54.976Z"
+  "updatedAt": "2026-12-18T10:18:33.970Z"
 }
