@@ -220,7 +220,7 @@ async function waitAndCapture() {
 // 11:30am Eastern with later fallbacks. GitHub cron is UTC and ignores DST, so each
 // slot is listed for both offsets and this window check decides which of the pair
 // actually records. A slot that arrives late still records before kickoff.
-const PRELIMINARY_ET_MINUTES = 11 * 60 + 30;
+const PRELIMINARY_ET_MINUTES = 0; // Temporary branch only: Dec 21, 2026 manual early capture.
 const nyClock = date => {
   const part = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York', weekday: 'long', year: 'numeric', month: '2-digit',
