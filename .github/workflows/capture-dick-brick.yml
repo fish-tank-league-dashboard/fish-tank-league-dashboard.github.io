@@ -1,5 +1,8 @@
 name: Capture Dick Brick
 on:
+  push:
+    branches: [early-brick-watch-2026-week15]
+    paths: [.github/workflows/capture-dick-brick.yml]
   workflow_dispatch:
     inputs:
       mode:
@@ -11,7 +14,7 @@ permissions:
   contents: write
 jobs:
   preliminary:
-    if: ${{ github.ref == 'refs/heads/early-brick-watch-2026-week15' && inputs.mode == 'preliminary' }}
+    if: ${{ github.ref == 'refs/heads/early-brick-watch-2026-week15' && (github.event_name == 'push' || inputs.mode == 'preliminary') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:
