@@ -1510,7 +1510,9 @@
             "winProbability": 0
           }
         }
-      ]
+      ],
+      "finalizedAt": "2026-12-22T08:10:55.407Z",
+      "awardManager": null
     }
   ]
 }
