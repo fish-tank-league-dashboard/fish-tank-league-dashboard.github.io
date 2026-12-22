@@ -3123,11 +3123,11 @@
       "a": "owner:chris",
       "al": "Chris",
       "at": "Backup Meat",
-      "as": 95.6,
+      "as": 102.06,
       "b": "owner:blake",
       "bl": "Blake",
       "bt": "Pasta Holy Trinity ",
-      "bs": 144.6,
+      "bs": 169.4,
       "status": "LIVE",
       "aTeamId": 6,
       "bTeamId": 10
@@ -3172,7 +3172,7 @@
       "b": "owner:nyle",
       "bl": "Nyle",
       "bt": "The Blessed Sherpa ",
-      "bs": 143.38,
+      "bs": 156.38,
       "status": "LIVE",
       "aTeamId": 4,
       "bTeamId": 7
@@ -61792,7 +61792,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 11.2
           },
           {
             "playerId": -16007,
@@ -62322,7 +62322,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 1.9
           },
           {
             "playerId": -16027,
@@ -62523,7 +62523,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 6.46
           },
           {
             "playerId": 4701936,
@@ -62746,7 +62746,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 2.7
           },
           {
             "playerId": 4685472,
@@ -62919,7 +62919,7 @@
             ],
             "lineupSlotId": 16,
             "status": "STARTER",
-            "points": 0
+            "points": 13
           },
           {
             "playerId": 5081335,
@@ -63068,7 +63068,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 1.6
           },
           {
             "playerId": 4572680,
@@ -63532,7 +63532,7 @@
             ],
             "lineupSlotId": 2,
             "status": "STARTER",
-            "points": 0
+            "points": 24.8
           },
           {
             "playerId": 4241478,
@@ -63598,7 +63598,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 16.4
           },
           {
             "playerId": 4241416,
@@ -63770,5 +63770,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-21T04:24:31.682Z"
+  "updatedAt": "2026-12-22T05:02:45.046Z"
 }
