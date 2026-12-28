@@ -1726,7 +1726,8 @@
       "season": 2026,
       "week": 16,
       "status": "preliminary",
-      "capturedAt": "2026-12-28T18:45:58.683Z",
+      "capturedAt": "2026-12-28T20:19:39.030Z",
+      "probabilityModel": "historical-player-residual-v1",
       "matchups": [
         {
           "id": 76,
@@ -1738,7 +1739,73 @@
             "projectedPoints": 147.00286327,
             "pointsAtCapture": 120.44,
             "startersLeft": 1,
-            "winProbability": 99.6
+            "winProbability": 94.1,
+            "remainingPlayers": [
+              {
+                "playerId": 4429795,
+                "player": "Jahmyr Gibbs",
+                "position": "RB",
+                "sampleCount": 13,
+                "history": [
+                  {
+                    "week": 1,
+                    "points": 33.6
+                  },
+                  {
+                    "week": 2,
+                    "points": 23.3
+                  },
+                  {
+                    "week": 3,
+                    "points": 41.4
+                  },
+                  {
+                    "week": 4,
+                    "points": 17.7
+                  },
+                  {
+                    "week": 5,
+                    "points": 37.7
+                  },
+                  {
+                    "week": 7,
+                    "points": 17.3
+                  },
+                  {
+                    "week": 8,
+                    "points": 24.8
+                  },
+                  {
+                    "week": 9,
+                    "points": 13.4
+                  },
+                  {
+                    "week": 10,
+                    "points": 44.2
+                  },
+                  {
+                    "week": 11,
+                    "points": 27.8
+                  },
+                  {
+                    "week": 12,
+                    "points": 48.2
+                  },
+                  {
+                    "week": 13,
+                    "points": 23.5
+                  },
+                  {
+                    "week": 15,
+                    "points": 30.2
+                  }
+                ],
+                "historicalMean": 29.47,
+                "historicalStdDev": 10.95,
+                "positionPriorSamples": 177,
+                "playerWeight": 0.684
+              }
+            ]
           },
           "away": {
             "teamId": 3,
@@ -1748,7 +1815,77 @@
             "projectedPoints": 124.54049586,
             "pointsAtCapture": 110.6,
             "startersLeft": 1,
-            "winProbability": 0.4
+            "winProbability": 5.9,
+            "remainingPlayers": [
+              {
+                "playerId": 4361050,
+                "player": "Isaiah Likely",
+                "position": "TE",
+                "sampleCount": 14,
+                "history": [
+                  {
+                    "week": 1,
+                    "points": 27.8
+                  },
+                  {
+                    "week": 2,
+                    "points": 8.3
+                  },
+                  {
+                    "week": 3,
+                    "points": 3.3
+                  },
+                  {
+                    "week": 4,
+                    "points": 13.6
+                  },
+                  {
+                    "week": 5,
+                    "points": 32.4
+                  },
+                  {
+                    "week": 6,
+                    "points": 23.9
+                  },
+                  {
+                    "week": 7,
+                    "points": 3.2
+                  },
+                  {
+                    "week": 9,
+                    "points": 16.3
+                  },
+                  {
+                    "week": 10,
+                    "points": 27.7
+                  },
+                  {
+                    "week": 11,
+                    "points": 4.5
+                  },
+                  {
+                    "week": 12,
+                    "points": 4
+                  },
+                  {
+                    "week": 13,
+                    "points": 18.7
+                  },
+                  {
+                    "week": 14,
+                    "points": 19.6
+                  },
+                  {
+                    "week": 15,
+                    "points": 4
+                  }
+                ],
+                "historicalMean": 14.81,
+                "historicalStdDev": 10.45,
+                "positionPriorSamples": 173,
+                "playerWeight": 0.7
+              }
+            ]
           }
         },
         {
@@ -1761,7 +1898,69 @@
             "projectedPoints": 122.77237297,
             "pointsAtCapture": 112.68,
             "startersLeft": 1,
-            "winProbability": 0.9
+            "winProbability": 6.6,
+            "remainingPlayers": [
+              {
+                "playerId": 4696981,
+                "player": "Cam Skattebo",
+                "position": "RB",
+                "sampleCount": 12,
+                "history": [
+                  {
+                    "week": 1,
+                    "points": 14.1
+                  },
+                  {
+                    "week": 2,
+                    "points": 9.5
+                  },
+                  {
+                    "week": 3,
+                    "points": 13
+                  },
+                  {
+                    "week": 4,
+                    "points": 7.6
+                  },
+                  {
+                    "week": 5,
+                    "points": 7.1
+                  },
+                  {
+                    "week": 6,
+                    "points": 0
+                  },
+                  {
+                    "week": 7,
+                    "points": 19.1
+                  },
+                  {
+                    "week": 10,
+                    "points": 27.2
+                  },
+                  {
+                    "week": 11,
+                    "points": 5.8
+                  },
+                  {
+                    "week": 12,
+                    "points": 7.3
+                  },
+                  {
+                    "week": 14,
+                    "points": 6.2
+                  },
+                  {
+                    "week": 15,
+                    "points": 19.2
+                  }
+                ],
+                "historicalMean": 11.34,
+                "historicalStdDev": 7.52,
+                "positionPriorSamples": 378,
+                "playerWeight": 0.667
+              }
+            ]
           },
           "away": {
             "teamId": 10,
@@ -1771,7 +1970,8 @@
             "projectedPoints": 136,
             "pointsAtCapture": 136,
             "startersLeft": 0,
-            "winProbability": 99.1
+            "winProbability": 93.4,
+            "remainingPlayers": []
           }
         },
         {
@@ -1784,7 +1984,8 @@
             "projectedPoints": 124.84,
             "pointsAtCapture": 124.84,
             "startersLeft": 0,
-            "winProbability": 50.8
+            "winProbability": 59.6,
+            "remainingPlayers": []
           },
           "away": {
             "teamId": 2,
@@ -1794,7 +1995,77 @@
             "projectedPoints": 124.7489822,
             "pointsAtCapture": 114.9,
             "startersLeft": 1,
-            "winProbability": 49.2
+            "winProbability": 40.4,
+            "remainingPlayers": [
+              {
+                "playerId": 4430027,
+                "player": "Sam LaPorta",
+                "position": "TE",
+                "sampleCount": 14,
+                "history": [
+                  {
+                    "week": 1,
+                    "points": 9.8
+                  },
+                  {
+                    "week": 2,
+                    "points": 17.2
+                  },
+                  {
+                    "week": 3,
+                    "points": 7.4
+                  },
+                  {
+                    "week": 4,
+                    "points": 22.4
+                  },
+                  {
+                    "week": 5,
+                    "points": 19.8
+                  },
+                  {
+                    "week": 7,
+                    "points": 2.8
+                  },
+                  {
+                    "week": 8,
+                    "points": 6.5
+                  },
+                  {
+                    "week": 9,
+                    "points": 7.2
+                  },
+                  {
+                    "week": 10,
+                    "points": 2.6
+                  },
+                  {
+                    "week": 11,
+                    "points": 9.2
+                  },
+                  {
+                    "week": 12,
+                    "points": 14.4
+                  },
+                  {
+                    "week": 13,
+                    "points": 5.3
+                  },
+                  {
+                    "week": 14,
+                    "points": 5.8
+                  },
+                  {
+                    "week": 15,
+                    "points": 6.3
+                  }
+                ],
+                "historicalMean": 9.76,
+                "historicalStdDev": 6.25,
+                "positionPriorSamples": 146,
+                "playerWeight": 0.7
+              }
+            ]
           }
         },
         {
@@ -1807,7 +2078,8 @@
             "projectedPoints": 112.14,
             "pointsAtCapture": 112.14,
             "startersLeft": 0,
-            "winProbability": 0
+            "winProbability": 0,
+            "remainingPlayers": []
           },
           "away": {
             "teamId": 9,
@@ -1817,7 +2089,8 @@
             "projectedPoints": 154,
             "pointsAtCapture": 154,
             "startersLeft": 0,
-            "winProbability": 100
+            "winProbability": 100,
+            "remainingPlayers": []
           }
         },
         {
@@ -1830,7 +2103,8 @@
             "projectedPoints": 97.26,
             "pointsAtCapture": 97.26,
             "startersLeft": 0,
-            "winProbability": 27.6
+            "winProbability": 34.3,
+            "remainingPlayers": []
           },
           "away": {
             "teamId": 8,
@@ -1840,7 +2114,137 @@
             "projectedPoints": 101.98517762,
             "pointsAtCapture": 62.84,
             "startersLeft": 3,
-            "winProbability": 72.4
+            "winProbability": 65.7,
+            "remainingPlayers": [
+              {
+                "playerId": 4595348,
+                "player": "Malik Nabers",
+                "position": "WR",
+                "sampleCount": 14,
+                "history": [
+                  {
+                    "week": 1,
+                    "points": 12.9
+                  },
+                  {
+                    "week": 2,
+                    "points": 1.1
+                  },
+                  {
+                    "week": 3,
+                    "points": 7.6
+                  },
+                  {
+                    "week": 4,
+                    "points": 23.2
+                  },
+                  {
+                    "week": 5,
+                    "points": 29.1
+                  },
+                  {
+                    "week": 6,
+                    "points": 28.5
+                  },
+                  {
+                    "week": 7,
+                    "points": 18.1
+                  },
+                  {
+                    "week": 9,
+                    "points": 9.3
+                  },
+                  {
+                    "week": 10,
+                    "points": 7.4
+                  },
+                  {
+                    "week": 11,
+                    "points": 18.5
+                  },
+                  {
+                    "week": 12,
+                    "points": 11.7
+                  },
+                  {
+                    "week": 13,
+                    "points": 4.7
+                  },
+                  {
+                    "week": 14,
+                    "points": 13.6
+                  },
+                  {
+                    "week": 15,
+                    "points": 21.4
+                  }
+                ],
+                "historicalMean": 14.79,
+                "historicalStdDev": 8.65,
+                "positionPriorSamples": 536,
+                "playerWeight": 0.7
+              },
+              {
+                "playerId": 4689936,
+                "player": "Jake Bates",
+                "position": "K",
+                "sampleCount": 8,
+                "history": [
+                  {
+                    "week": 5,
+                    "points": 10
+                  },
+                  {
+                    "week": 9,
+                    "points": 15
+                  },
+                  {
+                    "week": 10,
+                    "points": 5
+                  },
+                  {
+                    "week": 11,
+                    "points": 9
+                  },
+                  {
+                    "week": 12,
+                    "points": 10
+                  },
+                  {
+                    "week": 13,
+                    "points": 8
+                  },
+                  {
+                    "week": 14,
+                    "points": 9
+                  },
+                  {
+                    "week": 15,
+                    "points": 11
+                  }
+                ],
+                "historicalMean": 9.63,
+                "historicalStdDev": 2.83,
+                "positionPriorSamples": 115,
+                "playerWeight": 0.571
+              },
+              {
+                "playerId": -16008,
+                "player": "Lions D/ST",
+                "position": "D/ST",
+                "sampleCount": 1,
+                "history": [
+                  {
+                    "week": 11,
+                    "points": 14
+                  }
+                ],
+                "historicalMean": 14,
+                "historicalStdDev": null,
+                "positionPriorSamples": 165,
+                "playerWeight": 0.143
+              }
+            ]
           }
         }
       ]
