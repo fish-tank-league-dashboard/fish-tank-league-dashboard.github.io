@@ -1,0 +1,62 @@
+name: Watch Dick Brick preliminary
+
+# Independently scheduled caller updates this dedicated file on main.
+# No GitHub cron, official capture, finalize, or award writes.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/brick-watch-trigger.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  preliminary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: dick-brick-preliminary
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Capture and validate Monday preliminary only
+        env:
+          ESPN_LEAGUE_ID: "791101930"
+          ESPN_SEASON: "2026"
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/capture-dick-brick.mjs preliminary --scheduled && node scripts/capture-dick-brick.mjs preliminary-check; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Preliminary attempt $attempt failed; retrying in 30 seconds."
+              sleep 30
+            fi
+          done
+          echo "Fresh preliminary capture could not be validated."
+          exit 1
+      - name: Publish preliminary only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/dick-brick-preliminary.json; then
+            echo "Fresh preliminary already present; no change needed."
+            exit 0
+          fi
+          git config user.name "fish-tank-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -- data/dick-brick-preliminary.json
+          git commit -m "data: refresh Dick Brick preliminary (independent trigger)"
+          git pull --rebase
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
