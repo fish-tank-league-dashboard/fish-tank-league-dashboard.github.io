@@ -6,7 +6,7 @@
 //   finalize-wait - retry finalize every 15 minutes until ESPN marks the week final.
 //   finalize-pending - print yes if a captured week still awaits final scores.
 //   auto     - capture, then check for a missed capture, then finalize.
-// Nothing here estimates or back-fills a probability. Missing data is an error, not a guess.
+// Live odds are estimates from actual historical player scoring and ESPN projections. Missing data is an error, not a guess.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -60,16 +60,127 @@ export function projectedWinProbability(teamProjection, opponentProjection, rema
   return remaining ? Math.min(99.9, Math.max(0.1, probability)) : probability;
 }
 
+// Live probabilities are versioned. The legacy logistic helper above is retained
+// for old retrospective reports only; previously captured awards are never rebuilt.
+export const LIVE_PROBABILITY_MODEL = 'historical-player-residual-v1';
+const SIMULATIONS = 40000;
+const meanOf = scores => scores.reduce((sum, score) => sum + score, 0) / scores.length;
+const deviationOf = scores => scores.length > 1 ? Math.sqrt(scores.reduce((sum, score) => sum + (score - meanOf(scores)) ** 2, 0) / (scores.length - 1)) : 0;
+const positionOf = value => ({1:'QB',2:'RB',3:'WR',4:'TE',5:'K',16:'D/ST'})[value] || String(value || '').toUpperCase().replace(/^(DST|DEF)$/,'D/ST');
+
+// Use frozen ESPN roster scores, only finalized PRIOR weeks. Include nonzero
+// bench scores (they are real games), zero-point starters (injury/failed starts
+// are relevant), no IR or ambiguous zero-point bench rows. Dedupe player/week
+// across trades. Conflicting or missing scores are excluded instead of guessed.
+export function buildScoringHistory(league, week) {
+  const gamesByWeek = new Map();
+  for (const game of league.games || []) {
+    const w = Number(game.week);
+    if (!gamesByWeek.has(w)) gamesByWeek.set(w, []);
+    gamesByWeek.get(w).push(game);
+  }
+  const finals = new Set([...gamesByWeek].filter(([w, games]) => w < week && games.length && games.every(g => g.status === 'FINAL')).map(([w]) => w));
+  const rows = new Map(), conflicts = new Set();
+  for (const roster of league.advanced?.rosters || []) {
+    if (!finals.has(Number(roster.week))) continue;
+    for (const p of roster.players || []) {
+      if (!Number.isInteger(p.playerId) || !Number.isFinite(p.points) || p.status === 'IR' || (p.points === 0 && p.status !== 'STARTER')) continue;
+      const key = p.playerId + ':' + roster.week;
+      if (rows.has(key) && rows.get(key).points !== p.points) conflicts.add(key);
+      rows.set(key, { id: p.playerId, position: positionOf(p.position), week: Number(roster.week), points: p.points });
+    }
+  }
+  const history = new Map();
+  for (const [key, row] of rows) {
+    if (conflicts.has(key)) continue;
+    if (!history.has(row.id)) history.set(row.id, { position: row.position, samples: [] });
+    history.get(row.id).samples.push({ week: row.week, points: row.points });
+  }
+  for (const h of history.values()) {
+    h.samples.sort((a,b) => a.week-b.week);
+    h.scores = h.samples.map(s => s.points);
+    h.mean = meanOf(h.scores);
+    h.sd = deviationOf(h.scores);
+    h.residuals = h.scores.map(score => score - h.mean);
+  }
+  return history;
+}
+
+function playerDistribution(player, history) {
+  const own = history.get(player.id);
+  const position = positionOf(player.position || own?.position);
+  const candidates = [...history.entries()].filter(([id,h]) => id !== player.id && h.position === position && h.scores.length >= 4 && h.sd > 0);
+  const comparable = own?.scores.length >= 3 ? candidates.filter(([,h]) => Math.abs(h.mean-own.mean) <= Math.max(4, Math.abs(own.mean)*0.5)) : candidates;
+  const priorPlayers = comparable.reduce((n,[,h]) => n+h.scores.length,0) >= 24 ? comparable : candidates;
+  const prior = priorPlayers.flatMap(([,h]) => h.residuals);
+  const n = own?.scores.length || 0;
+  if (!prior.length && n < 4) throw new Error('Insufficient actual scoring history for ' + player.name + ' (' + position + '); refusing to guess win probability.');
+  const weight = prior.length ? n/(n+6) : 1;
+  const ownWidth = Math.max(0.75, 0.65*(own?.sd || 0)*Math.pow(Math.max(1,n),-0.2));
+  const priorWidth = prior.length ? Math.max(0.75,0.65*deviationOf(prior)*Math.pow(prior.length,-0.2)) : 0;
+  return { own: own?.residuals || [], prior, weight, ownWidth, priorWidth, metadata: {
+    playerId: player.id, player: player.name, position, sampleCount: n, history: own?.samples || [],
+    historicalMean: n ? Number(own.mean.toFixed(2)) : null, historicalStdDev: n > 1 ? Number(own.sd.toFixed(2)) : null,
+    positionPriorSamples: prior.length, playerWeight: Number(weight.toFixed(3))
+  }};
+}
+
+function seededRandom(seed) {
+  let state = (Number(seed) >>> 0) || 1;
+  return () => { state ^= state << 13; state ^= state >>> 17; state ^= state << 5; return ((state >>> 0)+0.5)/4294967296; };
+}
+function sampleResidual(distribution, random) {
+  const personal = distribution.own.length && (!distribution.prior.length || random() < distribution.weight);
+  const values = personal ? distribution.own : distribution.prior;
+  const width = personal ? distribution.ownWidth : distribution.priorWidth;
+  const z = Math.sqrt(-2*Math.log(random()))*Math.cos(2*Math.PI*random());
+  return values[Math.floor(random()*values.length)] + width*z;
+}
+
+// ESPN's live total is the expected baseline. Actual player-level scoring
+// residuals supply uncertainty; independent draws are combined across only
+// the starters still to play. Shrink small samples toward same-position peers
+// and smooth the empirical distribution so historic maxima aren't hard caps.
+// This estimates matchup odds, not an official ESPN probability or calibrated
+// guarantee. Unfinished games cannot round to 0/100; ties split equally.
+export function historicalMatchupOdds(home, away, homePlayers, awayPlayers, history, seed) {
+  const hd = homePlayers.map(p => playerDistribution(p, history));
+  const ad = awayPlayers.map(p => playerDistribution(p, history));
+  const margin = (hd.length ? home.projectedPoints : home.pointsAtCapture) - (ad.length ? away.projectedPoints : away.pointsAtCapture);
+  let hp;
+  if (!hd.length && !ad.length) hp = margin > 0 ? 100 : margin < 0 ? 0 : 50;
+  else {
+    const random = seededRandom(seed);
+    let wins = 0;
+    for (let i=0;i<SIMULATIONS;i++) {
+      let m = margin;
+      for (const d of hd) m += sampleResidual(d,random);
+      for (const d of ad) m -= sampleResidual(d,random);
+      wins += m > 0 ? 1 : m < 0 ? 0 : 0.5;
+    }
+    hp = Math.max(0.1,Math.min(99.9,Math.round(wins/SIMULATIONS*1000)/10));
+  }
+  return { home: {...home, winProbability: hp, remainingPlayers: hd.map(d=>d.metadata)},
+    away: {...away, winProbability: Number((100-hp).toFixed(1)), remainingPlayers: ad.map(d=>d.metadata)} };
+}
+
 // Starters whose NFL game has not finished, per fantasy team, from ESPN rosters and the NFL scoreboard.
 // Missing roster or schedule data is an error: without it the spread cannot be sized.
-export function startersLeft(schedule, unfinishedProTeams) {
+export function startersLeft(schedule, unfinishedProTeams, includePlayers = false) {
   const counts = new Map();
   for (const matchup of schedule) for (const side of [matchup.home, matchup.away]) {
     const entries = side.rosterForCurrentScoringPeriod?.entries;
     if (!Array.isArray(entries) || !entries.length) throw new Error(`ESPN returned no roster for team ${side.teamId}; refusing to record a probability.`);
     const starters = entries.filter(entry => ![20, 21].includes(entry.lineupSlotId));
-    const left = starters.filter(entry => unfinishedProTeams.has(String(entry.playerPoolEntry?.player?.proTeamId))).length;
-    counts.set(Number(side.teamId), { starters: starters.length, left });
+    const remaining = starters.filter(entry => unfinishedProTeams.has(String(entry.playerPoolEntry?.player?.proTeamId)));
+    const count = { starters: starters.length, left: remaining.length };
+    if (includePlayers) count.players = remaining.map(entry => {
+      const p = entry.playerPoolEntry?.player || {};
+      const id = Number(entry.playerId ?? p.id);
+      if (!Number.isInteger(id) || !p.fullName) throw new Error('Missing identity for remaining starter on team ' + side.teamId);
+      return { id, name: p.fullName, position: positionOf(p.defaultPositionId ?? p.positionId) };
+    });
+    counts.set(Number(side.teamId), count);
   }
   return counts;
 }
@@ -83,7 +194,7 @@ async function remainingContext(week) {
   const unfinished = new Set((nfl.events || [])
     .filter(event => !(event.status?.type?.completed ?? event.competitions?.[0]?.status?.type?.completed))
     .flatMap(event => (event.competitions?.[0]?.competitors || []).map(c => String(c.team?.id))));
-  return startersLeft(weekSchedule(payload, week), unfinished);
+  return startersLeft(weekSchedule(payload, week), unfinished, true);
 }
 
 // Names come from the site's own ESPN feed so the award matches the rest of the hub.
@@ -113,6 +224,16 @@ export function projectedSide(side, opponent, directory, left = null) {
   return { teamId: Number(side.teamId), ...details, projectedPoints, pointsAtCapture: Number(side.totalPointsLive ?? side.totalPoints ?? 0),
     ...(left ? { startersLeft: left.get(Number(side.teamId)).left } : {}),
     winProbability: projectedWinProbability(projectedPoints, opponentProjected, remaining) };
+}
+
+function projectedMatchup(matchup, directory, left, history, week) {
+  const home = projectedSide(matchup.home, matchup.away, directory, left);
+  const away = projectedSide(matchup.away, matchup.home, directory, left);
+  const hp = left.get(Number(matchup.home.teamId))?.players;
+  const ap = left.get(Number(matchup.away.teamId))?.players;
+  if (!Array.isArray(hp) || !Array.isArray(ap) || hp.length !== home.startersLeft || ap.length !== away.startersLeft)
+    throw new Error('Remaining player identities do not match starter counts for matchup ' + matchup.id);
+  return { id: matchup.id, ...historicalMatchupOdds(home, away, hp, ap, history, week*10000+Number(matchup.id)) };
 }
 
 export function awardCandidate(snapshot, finalSchedule) {
@@ -160,16 +281,14 @@ async function capture(now) {
   if (minutes <= 0) {
     throw new Error(`Missed the Week ${week} capture: first MNF kickoff was ${(-minutes).toFixed(1)} minutes ago and no snapshot exists. Week ${week} must be recorded as a manual award.`);
   }
-  const directory = teamDirectory(await readJson(leaguePath));
+  const league = await readJson(leaguePath);
+  const directory = teamDirectory(league);
   const schedule = weekSchedule(payload, week);
   if (!schedule.length) throw new Error(`ESPN returned no Week ${week} matchups`);
   const left = await remainingContext(week);
-  const matchups = schedule.map(matchup => ({
-    id: matchup.id,
-    home: projectedSide(matchup.home, matchup.away, directory, left),
-    away: projectedSide(matchup.away, matchup.home, directory, left)
-  }));
-  snapshots.snapshots.push({ season, week, capturedAt: now.toISOString(), firstMnfKickoff: kickoff.toISOString(), minutesBeforeKickoff: Math.round(minutes * 10) / 10, matchups });
+  const history = buildScoringHistory(league, week);
+  const matchups = schedule.map(matchup => projectedMatchup(matchup, directory, left, history, week));
+  snapshots.snapshots.push({ season, week, capturedAt: now.toISOString(), firstMnfKickoff: kickoff.toISOString(), minutesBeforeKickoff: Math.round(minutes * 10) / 10, probabilityModel: LIVE_PROBABILITY_MODEL, matchups });
   snapshots.snapshots.sort((a, b) => a.season - b.season || a.week - b.week);
   await writeJson(snapshotsPath, snapshots);
   return `Captured Week ${week} ${minutes.toFixed(1)} minutes before kickoff.`;
@@ -256,7 +375,7 @@ export function preliminaryIsFresh(preview, now, expectedWeek, expectedSeason = 
 async function preliminaryCheck(now) {
   const { week } = await leagueScoreboard();
   const preview = (await readJson(preliminaryPath, { previews: [] })).previews.find(row => row.season === season && row.week === week);
-  if (!preliminaryIsFresh(preview, now, week)) throw new Error(`Week ${week} has no fresh, complete preliminary preview from today's window.`);
+  if (preview?.probabilityModel !== LIVE_PROBABILITY_MODEL || !preliminaryIsFresh(preview, now, week)) throw new Error(`Week ${week} has no fresh, complete preliminary preview from today's window.`);
   return `Verified fresh Week ${week} preliminary: five matchups captured at ${preview.capturedAt}.`;
 }
 
@@ -273,22 +392,20 @@ async function preliminary(now, scheduled) {
   const { week, payload } = await leagueScoreboard();
   if (scheduled) {
     const existing = (await readJson(preliminaryPath, { previews: [] })).previews.find(row => row.season === season && row.week === week);
-    if (preliminaryIsFresh(existing, now, week)) return `Preliminary run skipped: Week ${week} already has a preview from today's window.`;
+    if (existing?.probabilityModel === LIVE_PROBABILITY_MODEL && preliminaryIsFresh(existing, now, week)) return `Preliminary run skipped: Week ${week} already has a preview from today's window.`;
   }
   const schedule = weekSchedule(payload, week);
   if (schedule.length !== 5 || new Set(schedule.map(matchup => matchup.id)).size !== 5) {
     throw new Error(`ESPN returned ${schedule.length} Week ${week} matchups; exactly five distinct matchups are required for a preliminary preview.`);
   }
-  const directory = teamDirectory(await readJson(leaguePath));
+  const league = await readJson(leaguePath);
+  const directory = teamDirectory(league);
   const left = await remainingContext(week);
-  const matchups = schedule.map(matchup => ({
-    id: matchup.id,
-    home: projectedSide(matchup.home, matchup.away, directory, left),
-    away: projectedSide(matchup.away, matchup.home, directory, left)
-  }));
+  const history = buildScoringHistory(league, week);
+  const matchups = schedule.map(matchup => projectedMatchup(matchup, directory, left, history, week));
   const previews = await readJson(preliminaryPath, { previews: [] });
   previews.previews = previews.previews.filter(row => !(row.season === season && row.week === week));
-  previews.previews.push({ season, week, status: 'preliminary', capturedAt: now.toISOString(), matchups });
+  previews.previews.push({ season, week, status: 'preliminary', capturedAt: now.toISOString(), probabilityModel: LIVE_PROBABILITY_MODEL, matchups });
   previews.previews.sort((a, b) => a.season - b.season || a.week - b.week);
   await writeJson(preliminaryPath, previews);
   return `Recorded preliminary Week ${week} projections for ${matchups.length} matchups.`;
@@ -376,9 +493,11 @@ async function verify() {
   const { week, payload } = await leagueScoreboard();
   const schedule = weekSchedule(payload, week);
   if (!schedule.length) throw new Error(`ESPN returned no Week ${week} matchups`);
-  const directory = teamDirectory(await readJson(leaguePath));
+  const league = await readJson(leaguePath);
+  const directory = teamDirectory(league);
   const left = await remainingContext(week);
-  schedule.forEach(matchup => { projectedSide(matchup.home, matchup.away, directory, left); projectedSide(matchup.away, matchup.home, directory, left); });
+  const history = buildScoringHistory(league, week);
+  schedule.forEach(matchup => projectedMatchup(matchup, directory, left, history, week));
   return `Verified ESPN access for Week ${week}: ${schedule.length} matchups with live projections and resolved team names.`;
 }
 
