@@ -5,6 +5,20 @@
   "awards": [
     {
       "season": 2026,
+      "week": 16,
+      "status": "verified",
+      "managerId": "owner:min",
+      "manager": "Min",
+      "team": "Splitpeesoup",
+      "opponent": "The Azz Train",
+      "opponentManager": "Nick",
+      "winProbability": 65.7,
+      "projectedPoints": 101.98517762,
+      "finalScore": "88.44–97.26",
+      "capturedAt": "2026-12-29T00:55:00.029Z"
+    },
+    {
+      "season": 2026,
       "week": 14,
       "status": "manual",
       "managerId": "owner:gilguy",

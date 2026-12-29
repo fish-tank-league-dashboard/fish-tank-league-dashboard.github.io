@@ -2040,7 +2040,9 @@
             ]
           }
         }
-      ]
+      ],
+      "finalizedAt": "2026-12-29T08:11:05.755Z",
+      "awardManager": "Min"
     }
   ]
 }
