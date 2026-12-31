@@ -3332,9 +3332,105 @@
     "available": true,
     "coverage": {
       "status": "partial",
-      "note": "Recent ESPN transactions captured for the current and previous scoring periods; older verified records are retained. unsupported mTransactions2 response for scoring period 17."
+      "note": "Recent ESPN transactions captured for the current and previous scoring periods; older verified records are retained."
     },
     "items": [
+      {
+        "id": "espn:1679639b-bf44-473e-bf03-940b8b3dd522:DROP:2473037:9",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 2473037,
+        "player": "Jason Myers",
+        "position": null,
+        "teamId": 9,
+        "team": "Dico Rowdle",
+        "manager": "Gilguy",
+        "ownerId": "owner:gilguy",
+        "date": "2026-12-30T08:13:22.942Z",
+        "completedAt": "2026-12-30T08:13:22.942Z",
+        "scoringPeriodId": 17,
+        "faab": null
+      },
+      {
+        "id": "espn:1679639b-bf44-473e-bf03-940b8b3dd522:WAIVER:4360234:9",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4360234,
+        "player": "Evan McPherson",
+        "position": null,
+        "teamId": 9,
+        "team": "Dico Rowdle",
+        "manager": "Gilguy",
+        "ownerId": "owner:gilguy",
+        "date": "2026-12-30T08:13:22.942Z",
+        "completedAt": "2026-12-30T08:13:22.942Z",
+        "scoringPeriodId": 17,
+        "faab": 0
+      },
+      {
+        "id": "espn:787784ee-e09b-4429-8989-d598056abf3d:DROP:4883647:5",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": 4883647,
+        "player": "Elic Ayomanor",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-30T08:13:22.942Z",
+        "completedAt": "2026-12-30T08:13:22.942Z",
+        "scoringPeriodId": 17,
+        "faab": null
+      },
+      {
+        "id": "espn:787784ee-e09b-4429-8989-d598056abf3d:WAIVER:4360761:5",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4360761,
+        "player": "Michael Wilson",
+        "position": null,
+        "teamId": 5,
+        "team": "8 Hole Reverend Rate",
+        "manager": "Mob",
+        "ownerId": "owner:mob",
+        "date": "2026-12-30T08:13:22.942Z",
+        "completedAt": "2026-12-30T08:13:22.942Z",
+        "scoringPeriodId": 17,
+        "faab": 0
+      },
+      {
+        "id": "espn:88852cef-3589-4cd6-ae02-55e2096225d6:DROP:-16024:3",
+        "kind": "DROP",
+        "type": "DROP",
+        "playerId": -16024,
+        "player": "Chargers D/ST",
+        "position": null,
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "date": "2026-12-30T08:13:22.941Z",
+        "completedAt": "2026-12-30T08:13:22.941Z",
+        "scoringPeriodId": 17,
+        "faab": null
+      },
+      {
+        "id": "espn:88852cef-3589-4cd6-ae02-55e2096225d6:WAIVER:4360516:3",
+        "kind": "WAIVER",
+        "type": "WAIVER",
+        "playerId": 4360516,
+        "player": "Tyrone Tracy Jr.",
+        "position": null,
+        "teamId": 3,
+        "team": "Right Reverend Raisins ",
+        "manager": "Rich",
+        "ownerId": "owner:rich",
+        "date": "2026-12-30T08:13:22.941Z",
+        "completedAt": "2026-12-30T08:13:22.941Z",
+        "scoringPeriodId": 17,
+        "faab": 6
+      },
       {
         "id": "espn:023163df-b9ae-429d-94ab-1b67530bade8:DROP:4695883:3",
         "kind": "DROP",
@@ -68201,8 +68297,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -68310,8 +68406,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -68749,8 +68845,8 @@
               20,
               21
             ],
-            "lineupSlotId": 4,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -68780,8 +68876,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 4,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -68842,8 +68938,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -68855,8 +68951,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 16,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -68903,21 +68999,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
-            "playerId": -16024,
-            "player": "Chargers D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -68926,6 +69009,22 @@
             "position": "D/ST",
             "eligibleSlots": [
               16,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": 4360516,
+            "player": "Tyrone Tracy Jr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
               20,
               21
             ],
@@ -69250,8 +69349,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -69376,8 +69475,8 @@
               20,
               21
             ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -69389,8 +69488,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 16,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -69440,8 +69539,8 @@
             "points": 0
           },
           {
-            "playerId": 4883647,
-            "player": "Elic Ayomanor",
+            "playerId": 4360761,
+            "player": "Michael Wilson",
             "position": "WR",
             "eligibleSlots": [
               3,
@@ -69452,8 +69551,25 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 21,
+            "status": "IR",
+            "points": 0
+          },
+          {
+            "playerId": 5083754,
+            "player": "Ryan Flournoy",
+            "position": "WR",
+            "eligibleSlots": [
+              3,
+              4,
+              5,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           }
         ],
@@ -69503,8 +69619,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 4,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -69552,7 +69668,7 @@
               20,
               21
             ],
-            "lineupSlotId": 4,
+            "lineupSlotId": 23,
             "status": "STARTER",
             "points": 0
           },
@@ -69625,8 +69741,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -69642,8 +69758,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -69675,8 +69791,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 2,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -70316,8 +70432,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 2,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -70349,8 +70465,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -70453,19 +70569,6 @@
             "points": 0
           },
           {
-            "playerId": 2473037,
-            "player": "Jason Myers",
-            "position": "K",
-            "eligibleSlots": [
-              17,
-              20,
-              21
-            ],
-            "lineupSlotId": 17,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4685720,
             "player": "Bryce Young",
             "position": "QB",
@@ -70507,6 +70610,19 @@
               21
             ],
             "lineupSlotId": 16,
+            "status": "STARTER",
+            "points": 0
+          },
+          {
+            "playerId": 4360234,
+            "player": "Evan McPherson",
+            "position": "K",
+            "eligibleSlots": [
+              17,
+              20,
+              21
+            ],
+            "lineupSlotId": 17,
             "status": "STARTER",
             "points": 0
           }
@@ -70780,5 +70896,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29T13:10:07.837Z"
+  "updatedAt": "2026-12-31T13:05:40.072Z"
 }
