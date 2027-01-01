@@ -3277,7 +3277,7 @@
       "b": "owner:min",
       "bl": "Min",
       "bt": "Splitpeesoup",
-      "bs": 0,
+      "bs": 17.6,
       "status": "LIVE",
       "aTeamId": 6,
       "bTeamId": 8
@@ -3288,7 +3288,7 @@
       "a": "owner:jake",
       "al": "Jake",
       "at": "Serenity Now, Insanity Later",
-      "as": 0,
+      "as": 22.9,
       "b": "owner:nick",
       "bl": "Nick",
       "bt": "The Azz Train",
@@ -3307,7 +3307,7 @@
       "b": "owner:gilguy",
       "bl": "Gilguy",
       "bt": "Dico Rowdle",
-      "bs": 0,
+      "bs": 18,
       "status": "LIVE",
       "aTeamId": 7,
       "bTeamId": 9
@@ -3318,7 +3318,7 @@
       "a": "owner:michael",
       "al": "Michael",
       "at": "Unbridled Enthusiasm",
-      "as": 0,
+      "as": 89.1,
       "b": "owner:rich",
       "bl": "Rich",
       "bt": "Right Reverend Raisins ",
@@ -68282,7 +68282,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 48.5
           },
           {
             "playerId": 4241389,
@@ -68362,7 +68362,7 @@
             ],
             "lineupSlotId": 0,
             "status": "STARTER",
-            "points": 0
+            "points": 40.6
           },
           {
             "playerId": 4360248,
@@ -68501,7 +68501,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 6.5
           },
           {
             "playerId": 4429013,
@@ -68567,7 +68567,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 9.2
           },
           {
             "playerId": 4426354,
@@ -68601,7 +68601,7 @@
             ],
             "lineupSlotId": 4,
             "status": "STARTER",
-            "points": 0
+            "points": 22.9
           },
           {
             "playerId": 4596448,
@@ -68817,22 +68817,6 @@
             "points": 0
           },
           {
-            "playerId": 4685382,
-            "player": "Omarion Hampton",
-            "position": "RB",
-            "eligibleSlots": [
-              2,
-              3,
-              23,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
             "playerId": 4258173,
             "player": "Nico Collins",
             "position": "WR",
@@ -69004,8 +68988,24 @@
             "points": 0
           },
           {
-            "playerId": -16026,
-            "player": "Seahawks D/ST",
+            "playerId": 4360516,
+            "player": "Tyrone Tracy Jr.",
+            "position": "RB",
+            "eligibleSlots": [
+              2,
+              3,
+              23,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16020,
+            "player": "Jets D/ST",
             "position": "D/ST",
             "eligibleSlots": [
               16,
@@ -69017,12 +69017,13 @@
             "points": 0
           },
           {
-            "playerId": 4360516,
-            "player": "Tyrone Tracy Jr.",
-            "position": "RB",
+            "playerId": 15818,
+            "player": "Keenan Allen",
+            "position": "WR",
             "eligibleSlots": [
-              2,
               3,
+              4,
+              5,
               23,
               7,
               20,
@@ -69855,8 +69856,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -70080,10 +70081,11 @@
             "points": 0
           },
           {
-            "playerId": 4241474,
-            "player": "Brian Robinson Jr.",
+            "playerId": 4696044,
+            "player": "Kaelon Black",
             "position": "RB",
             "eligibleSlots": [
+              25,
               2,
               3,
               23,
@@ -70091,8 +70093,8 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           }
         ],
@@ -70142,8 +70144,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -70158,8 +70160,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 2,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -70194,7 +70196,7 @@
             ],
             "lineupSlotId": 23,
             "status": "STARTER",
-            "points": 0
+            "points": 17.6
           },
           {
             "playerId": 4432620,
@@ -70292,7 +70294,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 15
           },
           {
             "playerId": 4685247,
@@ -70415,7 +70417,7 @@
               20,
               21
             ],
-            "lineupSlotId": 23,
+            "lineupSlotId": 2,
             "status": "STARTER",
             "points": 0
           },
@@ -70516,8 +70518,8 @@
               20,
               21
             ],
-            "lineupSlotId": 2,
-            "status": "STARTER",
+            "lineupSlotId": 20,
+            "status": "BENCH",
             "points": 0
           },
           {
@@ -70564,22 +70566,8 @@
               20,
               21
             ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
-            "points": 0
-          },
-          {
-            "playerId": 4685720,
-            "player": "Bryce Young",
-            "position": "QB",
-            "eligibleSlots": [
-              0,
-              7,
-              20,
-              21
-            ],
-            "lineupSlotId": 20,
-            "status": "BENCH",
+            "lineupSlotId": 23,
+            "status": "STARTER",
             "points": 0
           },
           {
@@ -70601,19 +70589,6 @@
             "points": 0
           },
           {
-            "playerId": -16018,
-            "player": "Saints D/ST",
-            "position": "D/ST",
-            "eligibleSlots": [
-              16,
-              20,
-              21
-            ],
-            "lineupSlotId": 16,
-            "status": "STARTER",
-            "points": 0
-          },
-          {
             "playerId": 4360234,
             "player": "Evan McPherson",
             "position": "K",
@@ -70623,6 +70598,33 @@
               21
             ],
             "lineupSlotId": 17,
+            "status": "STARTER",
+            "points": 18
+          },
+          {
+            "playerId": 4426339,
+            "player": "Spencer Rattler",
+            "position": "QB",
+            "eligibleSlots": [
+              0,
+              7,
+              20,
+              21
+            ],
+            "lineupSlotId": 20,
+            "status": "BENCH",
+            "points": 0
+          },
+          {
+            "playerId": -16002,
+            "player": "Bills D/ST",
+            "position": "D/ST",
+            "eligibleSlots": [
+              16,
+              20,
+              21
+            ],
+            "lineupSlotId": 16,
             "status": "STARTER",
             "points": 0
           }
@@ -70658,7 +70660,7 @@
             ],
             "lineupSlotId": 20,
             "status": "BENCH",
-            "points": 0
+            "points": 24.7
           },
           {
             "playerId": 4567048,
@@ -70896,5 +70898,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31T13:05:40.072Z"
+  "updatedAt": "2027-01-01T05:18:44.325Z"
 }
